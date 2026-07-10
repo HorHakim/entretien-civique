@@ -1,0 +1,2840 @@
+[
+  {
+    "id": 1,
+    "theme": "Principes et valeurs de la République",
+    "question": "Complétez les paroles de la Marseillaise : « Allons enfants de la patrie... »",
+    "bonne_reponse": "« ... le jour de gloire est arrivé ! »",
+    "distracteurs": [
+      "« ... contre nous de la tyrannie ! »",
+      "« ... aux armes, citoyens ! »",
+      "« ... le drapeau de la victoire ! »"
+    ]
+  },
+  {
+    "id": 2,
+    "theme": "Principes et valeurs de la République",
+    "question": "Dans le cadre d'un entretien d'embauche, que peut-on demander au candidat ?",
+    "bonne_reponse": "Uniquement des questions liées au poste : ses compétences, sa formation, son expérience professionnelle. Les questions sur la religion, les opinions politiques, la santé ou le désir d'enfant sont interdites (discrimination).",
+    "distracteurs": [
+      "Toutes les questions utiles à l'employeur, y compris sur la situation familiale et le désir d'enfant.",
+      "Uniquement des questions sur le diplôme obtenu, sans évoquer l'expérience professionnelle.",
+      "Des questions sur la religion, à condition qu'elles restent générales et non insistantes."
+    ]
+  },
+  {
+    "id": 3,
+    "theme": "Principes et valeurs de la République",
+    "question": "Déclarer ses revenus aux services fiscaux est :",
+    "bonne_reponse": "Une obligation légale (un devoir du citoyen).",
+    "distracteurs": [
+      "Une démarche facultative, recommandée mais non obligatoire.",
+      "Une obligation réservée aux salariés, pas aux indépendants.",
+      "Un acte volontaire de civisme sans valeur légale contraignante."
+    ]
+  },
+  {
+    "id": 4,
+    "theme": "Principes et valeurs de la République",
+    "question": "En France, les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+    "bonne_reponse": "Les impôts financent les services publics : écoles, hôpitaux, routes, police, justice.",
+    "distracteurs": [
+      "Les impôts financent uniquement les salaires des fonctionnaires de l'État.",
+      "Les impôts financent principalement le remboursement de la dette des entreprises.",
+      "Les impôts sont reversés directement aux communes sans passer par le budget national."
+    ]
+  },
+  {
+    "id": 5,
+    "theme": "Principes et valeurs de la République",
+    "question": "La liberté d'association est :",
+    "bonne_reponse": "Une liberté fondamentale, garantie par la loi de 1901.",
+    "distracteurs": [
+      "Une liberté fondamentale, garantie par la loi de 1905.",
+      "Un droit encadré, garanti par la loi de 1881 sur la presse.",
+      "Une liberté fondamentale, garantie par la seule Constitution de 1958."
+    ]
+  },
+  {
+    "id": 6,
+    "theme": "Principes et valeurs de la République",
+    "question": "La liberté d'expression sur les réseaux sociaux en France est :",
+    "bonne_reponse": "Autorisée, mais encadrée par la loi : l'injure, la diffamation et l'incitation à la haine sont interdites.",
+    "distracteurs": [
+      "Totale et sans aucune limite, y compris pour l'injure et la diffamation.",
+      "Interdite par principe sur les réseaux sociaux, sauf autorisation préalable.",
+      "Autorisée uniquement pour les personnes inscrites sur les listes électorales."
+    ]
+  },
+  {
+    "id": 7,
+    "theme": "Principes et valeurs de la République",
+    "question": "Lequel de ces prénoms évoque un symbole de la République ?",
+    "bonne_reponse": "Marianne.",
+    "distracteurs": [
+      "Clémence.",
+      "Liberté.",
+      "Victoire."
+    ]
+  },
+  {
+    "id": 8,
+    "theme": "Principes et valeurs de la République",
+    "question": "Lequel de ces symboles représente la République française ?",
+    "bonne_reponse": "Le drapeau tricolore bleu, blanc, rouge (autres symboles possibles : Marianne, le coq).",
+    "distracteurs": [
+      "Le drapeau blanc frappé d'une fleur de lys.",
+      "L'aigle impérial doré.",
+      "La croix de Lorraine."
+    ]
+  },
+  {
+    "id": 9,
+    "theme": "Principes et valeurs de la République",
+    "question": "Où peut-on voir la devise de la République ?",
+    "bonne_reponse": "Sur les façades des mairies et des bâtiments publics (aussi sur les pièces de monnaie et les documents officiels).",
+    "distracteurs": [
+      "Uniquement sur les cartes d'identité.",
+      "Uniquement dans les manuels scolaires d'histoire.",
+      "Sur les plaques d'immatriculation des véhicules."
+    ]
+  },
+  {
+    "id": 10,
+    "theme": "Principes et valeurs de la République",
+    "question": "Lesquels sont des symboles officiels de la République française ?",
+    "bonne_reponse": "Le drapeau tricolore, La Marseillaise, Marianne, la devise « Liberté, Égalité, Fraternité » et le 14 juillet.",
+    "distracteurs": [
+      "Le drapeau tricolore, La Marseillaise et Marianne, mais pas la fête nationale du 14 juillet.",
+      "Uniquement le drapeau tricolore et la devise « Liberté, Égalité, Fraternité ».",
+      "La Marseillaise, le coq gaulois, la tour Eiffel et le 14 juillet."
+    ]
+  },
+  {
+    "id": 11,
+    "theme": "Principes et valeurs de la République",
+    "question": "Peut-on brûler publiquement un drapeau français ?",
+    "bonne_reponse": "Non, c'est interdit : l'outrage au drapeau est puni par la loi.",
+    "distracteurs": [
+      "Oui, c'est un droit protégé par la liberté d'expression.",
+      "Oui, à condition de ne pas troubler l'ordre public.",
+      "Non, mais seulement s'il s'agit du drapeau d'un pays étranger."
+    ]
+  },
+  {
+    "id": 12,
+    "theme": "Principes et valeurs de la République",
+    "question": "Quand la sécurité sociale a-t-elle été établie en France ?",
+    "bonne_reponse": "En 1945, à la fin de la Seconde Guerre mondiale.",
+    "distracteurs": [
+      "En 1936, lors du Front populaire.",
+      "En 1958, avec la Ve République.",
+      "En 1981, sous la présidence de François Mitterrand."
+    ]
+  },
+  {
+    "id": 13,
+    "theme": "Principes et valeurs de la République",
+    "question": "Que commémore la fête nationale ?",
+    "bonne_reponse": "La prise de la Bastille, le 14 juillet 1789 (et la fête de la Fédération de 1790).",
+    "distracteurs": [
+      "La proclamation de la Ire République, en 1792.",
+      "La prise du pouvoir par Napoléon Bonaparte, en 1799.",
+      "La signature de la Déclaration des droits de l'homme, en 1789."
+    ]
+  },
+  {
+    "id": 14,
+    "theme": "Principes et valeurs de la République",
+    "question": "Que porte Marianne sur la tête ?",
+    "bonne_reponse": "Un bonnet phrygien.",
+    "distracteurs": [
+      "Une couronne de lauriers.",
+      "Un diadème doré.",
+      "Un chapeau tricolore à cocarde."
+    ]
+  },
+  {
+    "id": 15,
+    "theme": "Principes et valeurs de la République",
+    "question": "Que signifie le mot « fraternité » dans la devise française ?",
+    "bonne_reponse": "La solidarité entre tous les citoyens : s'entraider et se respecter.",
+    "distracteurs": [
+      "Le respect strict de la hiérarchie sociale entre citoyens.",
+      "L'obligation de partager équitablement son patrimoine.",
+      "Le devoir de voter à chaque élection organisée dans le pays."
+    ]
+  },
+  {
+    "id": 16,
+    "theme": "Principes et valeurs de la République",
+    "question": "Quel symbole de la République peut-on voir sur les maillots de l'équipe de France de football ?",
+    "bonne_reponse": "Le coq.",
+    "distracteurs": [
+      "L'aigle.",
+      "Le lion.",
+      "La fleur de lys."
+    ]
+  },
+  {
+    "id": 17,
+    "theme": "Principes et valeurs de la République",
+    "question": "Quelle est la devise de la République française ?",
+    "bonne_reponse": "Liberté, Égalité, Fraternité.",
+    "distracteurs": [
+      "Unité, Travail, Progrès.",
+      "Liberté, Égalité, Solidarité.",
+      "Ordre, Justice, Fraternité."
+    ]
+  },
+  {
+    "id": 18,
+    "theme": "Principes et valeurs de la République",
+    "question": "Qu'est-ce que la liberté d'association ?",
+    "bonne_reponse": "Le droit de créer une association ou d'y adhérer librement.",
+    "distracteurs": [
+      "Le droit de se réunir uniquement dans un cadre syndical professionnel.",
+      "L'obligation de déclarer toute réunion privée de plus de dix personnes.",
+      "Le droit de créer une entreprise commerciale sans autorisation préalable."
+    ]
+  },
+  {
+    "id": 19,
+    "theme": "Principes et valeurs de la République",
+    "question": "Qu'est-ce qu'une liberté ?",
+    "bonne_reponse": "Le droit de faire tout ce qui ne nuit pas à autrui (article 4 de la Déclaration de 1789).",
+    "distracteurs": [
+      "Le droit de faire tout ce que la loi n'interdit pas, même au détriment d'autrui.",
+      "Un privilège accordé par l'État à certains citoyens méritants.",
+      "Le droit de refuser toute obligation légale jugée contraignante."
+    ]
+  },
+  {
+    "id": 20,
+    "theme": "Principes et valeurs de la République",
+    "question": "Selon la Constitution, la France est une République...",
+    "bonne_reponse": "Indivisible, laïque, démocratique et sociale (article 1er de la Constitution).",
+    "distracteurs": [
+      "Indivisible, laïque, démocratique et fédérale.",
+      "Unitaire, laïque, parlementaire et sociale.",
+      "Indivisible, laïque, présidentielle et sociale."
+    ]
+  },
+  {
+    "id": 21,
+    "theme": "Principes et valeurs de la République",
+    "question": "Sur quel document peut-on voir Marianne ?",
+    "bonne_reponse": "Sur les timbres-poste (et sur de nombreux documents officiels).",
+    "distracteurs": [
+      "Uniquement sur les billets de banque en euros.",
+      "Uniquement sur le passeport français.",
+      "Sur les plaques d'immatriculation."
+    ]
+  },
+  {
+    "id": 22,
+    "theme": "Principes et valeurs de la République",
+    "question": "Une des valeurs de la devise républicaine est l'Égalité. Qu'est-ce que cela signifie ?",
+    "bonne_reponse": "Tous les citoyens sont égaux devant la loi, sans distinction d'origine, de sexe ou de religion.",
+    "distracteurs": [
+      "Tous les citoyens doivent percevoir le même salaire quel que soit leur emploi.",
+      "Chaque citoyen dispose du même patrimoine garanti par l'État.",
+      "Tous les citoyens partagent les mêmes opinions politiques reconnues par la loi."
+    ]
+  },
+  {
+    "id": 23,
+    "theme": "Principes et valeurs de la République",
+    "question": "Une personne peut-elle changer librement de religion en France ?",
+    "bonne_reponse": "Oui, la liberté de conscience garantit le droit de croire, de ne pas croire et de changer de religion.",
+    "distracteurs": [
+      "Non, la religion déclarée à la naissance ne peut être modifiée légalement.",
+      "Oui, mais seulement après autorisation d'un tribunal.",
+      "Non, sauf conversion vers la religion majoritaire du pays."
+    ]
+  },
+  {
+    "id": 24,
+    "theme": "Principes et valeurs de la République",
+    "question": "Selon le principe de laïcité, que signifie la neutralité de l'État ?",
+    "bonne_reponse": "L'État ne favorise et ne subventionne aucune religion ; il traite tous les usagers de la même façon, quelles que soient leurs croyances.",
+    "distracteurs": [
+      "L'État soutient financièrement toutes les religions de manière égale.",
+      "L'État favorise la religion majoritaire tout en tolérant les autres cultes.",
+      "L'État interdit toute pratique religieuse dans l'espace privé."
+    ]
+  },
+  {
+    "id": 25,
+    "theme": "Principes et valeurs de la République",
+    "question": "Que peut faire un usager du service public dans une mairie ?",
+    "bonne_reponse": "Porter un signe religieux : la neutralité s'impose aux agents publics, pas aux usagers.",
+    "distracteurs": [
+      "Refuser de répondre à un agent public en raison de sa religion.",
+      "Exiger d'être reçu par un agent de la même confession.",
+      "Demander la suppression de tout symbole religieux dans le bâtiment."
+    ]
+  },
+  {
+    "id": 26,
+    "theme": "Principes et valeurs de la République",
+    "question": "En France, il est possible pour l'État de financer :",
+    "bonne_reponse": "Les aumôneries (hôpitaux, prisons, armées) et l'entretien des édifices religieux construits avant 1905. Il ne peut financer aucun culte.",
+    "distracteurs": [
+      "Tous les cultes de manière égale, à hauteur d'un budget annuel fixe.",
+      "Uniquement la construction de nouveaux lieux de culte publics.",
+      "Les salaires des ministres du culte des principales religions reconnues."
+    ]
+  },
+  {
+    "id": 27,
+    "theme": "Principes et valeurs de la République",
+    "question": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+    "bonne_reponse": "En 1905.",
+    "distracteurs": [
+      "En 1901.",
+      "En 1889.",
+      "En 1946."
+    ]
+  },
+  {
+    "id": 28,
+    "theme": "Principes et valeurs de la République",
+    "question": "Que dit la loi de 1905 ?",
+    "bonne_reponse": "La République assure la liberté de conscience et garantit le libre exercice des cultes ; elle ne reconnaît, ne salarie ni ne subventionne aucun culte.",
+    "distracteurs": [
+      "La République reconnaît un culte officiel tout en tolérant les autres.",
+      "La République subventionne les cultes reconnus avant la Révolution.",
+      "La République garantit la liberté de conscience mais impose la neutralité aux usagers des services publics."
+    ]
+  },
+  {
+    "id": 29,
+    "theme": "Principes et valeurs de la République",
+    "question": "Que garantit le principe de laïcité ?",
+    "bonne_reponse": "La liberté de conscience : croire, ne pas croire, changer de religion, et l'égalité de tous devant la loi.",
+    "distracteurs": [
+      "La primauté d'une religion nationale reconnue par l'État.",
+      "L'interdiction de toute pratique religieuse dans l'espace public.",
+      "Le financement équitable de tous les cultes par l'État."
+    ]
+  },
+  {
+    "id": 30,
+    "theme": "Principes et valeurs de la République",
+    "question": "Quel jour célèbre-t-on officiellement la laïcité en France ?",
+    "bonne_reponse": "Le 9 décembre, jour anniversaire de la loi de 1905.",
+    "distracteurs": [
+      "Le 14 juillet.",
+      "Le 21 mars.",
+      "Le 11 novembre."
+    ]
+  },
+  {
+    "id": 31,
+    "theme": "Principes et valeurs de la République",
+    "question": "Quel symbole religieux peut être porté dans une école publique dans le respect de la laïcité ?",
+    "bonne_reponse": "Un signe discret (par exemple un petit pendentif). Les signes et tenues religieux ostensibles sont interdits pour les élèves.",
+    "distracteurs": [
+      "N'importe quel signe religieux, du moment qu'il ne dérange pas les autres élèves.",
+      "Aucun signe religieux, discret ou non, n'est toléré pour les élèves.",
+      "Un signe religieux ostensible, à condition d'en informer au préalable la direction."
+    ]
+  },
+  {
+    "id": 32,
+    "theme": "Principes et valeurs de la République",
+    "question": "Quel terme désigne précisément la haine ou les préjugés contre les Juifs ?",
+    "bonne_reponse": "L'antisémitisme.",
+    "distracteurs": [
+      "La xénophobie.",
+      "Le racisme.",
+      "L'islamophobie."
+    ]
+  },
+  {
+    "id": 33,
+    "theme": "Principes et valeurs de la République",
+    "question": "Quel texte est considéré comme le texte fondateur de la laïcité ?",
+    "bonne_reponse": "La loi du 9 décembre 1905 de séparation des Églises et de l'État.",
+    "distracteurs": [
+      "La Déclaration des droits de l'homme et du citoyen de 1789.",
+      "La Constitution de 1958.",
+      "La loi Jules Ferry de 1882."
+    ]
+  },
+  {
+    "id": 34,
+    "theme": "Principes et valeurs de la République",
+    "question": "Quelle institution française doit rester neutre en matière de religion ?",
+    "bonne_reponse": "L'État (et tous les services publics, dont l'école publique).",
+    "distracteurs": [
+      "Les associations cultuelles privées.",
+      "Les partis politiques.",
+      "Les entreprises privées de plus de 50 salariés."
+    ]
+  },
+  {
+    "id": 35,
+    "theme": "Principes et valeurs de la République",
+    "question": "Qu'est-ce que la laïcité ?",
+    "bonne_reponse": "La séparation des religions et de l'État : chacun est libre de croire ou de ne pas croire, et l'État est neutre.",
+    "distracteurs": [
+      "Le rejet officiel de toute pratique religieuse par l'État.",
+      "La reconnaissance par l'État d'une religion nationale tout en tolérant les autres.",
+      "L'obligation pour chaque citoyen de déclarer sa religion à l'administration."
+    ]
+  },
+  {
+    "id": 36,
+    "theme": "Principes et valeurs de la République",
+    "question": "À l'école, la charte de la laïcité permet de :",
+    "bonne_reponse": "Expliquer et faire partager aux élèves les valeurs de la laïcité et de la République.",
+    "distracteurs": [
+      "Interdire tout enseignement portant sur les faits religieux.",
+      "Imposer une religion commune enseignée à tous les élèves.",
+      "Autoriser les enseignants à afficher leurs convictions religieuses en classe."
+    ]
+  },
+  {
+    "id": 37,
+    "theme": "Principes et valeurs de la République",
+    "question": "Qui doit respecter et veiller à la neutralité religieuse dans les services publics ?",
+    "bonne_reponse": "Les agents publics (les fonctionnaires).",
+    "distracteurs": [
+      "Tous les usagers des services publics, sans exception.",
+      "Uniquement les enseignants, pas les autres fonctionnaires.",
+      "Les seuls ministres du gouvernement."
+    ]
+  },
+  {
+    "id": 38,
+    "theme": "Principes et valeurs de la République",
+    "question": "Une personne déclare ne croire en aucun dieu. On peut dire :",
+    "bonne_reponse": "Qu'elle est athée.",
+    "distracteurs": [
+      "Agnostique.",
+      "Laïque.",
+      "Anticléricale."
+    ]
+  },
+  {
+    "id": 39,
+    "theme": "Système institutionnel et politique",
+    "question": "Comment est désigné le Premier ministre ?",
+    "bonne_reponse": "Il est nommé par le Président de la République.",
+    "distracteurs": [
+      "Il est élu au suffrage universel direct en même temps que les députés.",
+      "Il est désigné par le Conseil constitutionnel.",
+      "Il est élu par le Sénat parmi ses membres."
+    ]
+  },
+  {
+    "id": 40,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui peut se présenter aux élections présidentielles ?",
+    "bonne_reponse": "Tout citoyen français de 18 ans ou plus, jouissant de ses droits civiques (et ayant obtenu 500 parrainages d'élus).",
+    "distracteurs": [
+      "Tout citoyen français de 23 ans ou plus, sans autre condition.",
+      "Tout citoyen européen résidant en France depuis 5 ans.",
+      "Tout citoyen français de 18 ans, sans nécessité de parrainages."
+    ]
+  },
+  {
+    "id": 41,
+    "theme": "Système institutionnel et politique",
+    "question": "À qui appartient la souveraineté nationale ?",
+    "bonne_reponse": "Au peuple, qui l'exerce par ses représentants élus et par le référendum.",
+    "distracteurs": [
+      "Au Président de la République, garant de l'unité nationale.",
+      "Au Parlement, seul dépositaire légitime de la souveraineté.",
+      "À l'ensemble des institutions de l'État, de façon collégiale."
+    ]
+  },
+  {
+    "id": 42,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui est élu lors des élections municipales ?",
+    "bonne_reponse": "Les conseillers municipaux (qui élisent ensuite le maire).",
+    "distracteurs": [
+      "Le maire directement, par les habitants de la commune.",
+      "Les conseillers départementaux.",
+      "Le préfet de la commune."
+    ]
+  },
+  {
+    "id": 43,
+    "theme": "Système institutionnel et politique",
+    "question": "L'inscription sur les listes électorales est :",
+    "bonne_reponse": "Obligatoire (elle est automatique à 18 ans pour les jeunes recensés).",
+    "distracteurs": [
+      "Facultative, à la discrétion de chaque citoyen.",
+      "Obligatoire uniquement pour les fonctionnaires.",
+      "Automatique dès la naissance pour tout citoyen français."
+    ]
+  },
+  {
+    "id": 44,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle condition est nécessaire pour voter aux élections présidentielles ?",
+    "bonne_reponse": "Être de nationalité française, majeur (18 ans) et inscrit sur les listes électorales.",
+    "distracteurs": [
+      "Être de nationalité française, avoir 16 ans et être inscrit sur les listes.",
+      "Résider en France depuis au moins 10 ans, quelle que soit la nationalité.",
+      "Être majeur et posséder un titre de séjour valide."
+    ]
+  },
+  {
+    "id": 45,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle condition faut-il remplir pour être candidat aux élections municipales ?",
+    "bonne_reponse": "Avoir 18 ans et être de nationalité française ou citoyen d'un pays de l'Union européenne.",
+    "distracteurs": [
+      "Avoir 23 ans et être exclusivement de nationalité française.",
+      "Avoir 18 ans et résider en France depuis au moins 5 ans, quelle que soit la nationalité.",
+      "Être de nationalité française uniquement, sans condition d'âge précise."
+    ]
+  },
+  {
+    "id": 46,
+    "theme": "Système institutionnel et politique",
+    "question": "Parmi ces autorités, laquelle est élue ?",
+    "bonne_reponse": "Le maire (le préfet et le recteur, eux, sont nommés).",
+    "distracteurs": [
+      "Le préfet.",
+      "Le recteur d'académie.",
+      "Le procureur de la République."
+    ]
+  },
+  {
+    "id": 47,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelles sont les fonctions du maire ?",
+    "bonne_reponse": "Il dirige la commune, est officier d'état civil (il célèbre les mariages) et représente l'État dans la commune.",
+    "distracteurs": [
+      "Il dirige la commune et vote les lois nationales au nom de ses administrés.",
+      "Il représente uniquement l'État, sans autorité propre sur la commune.",
+      "Il nomme les préfets et sous-préfets de son département."
+    ]
+  },
+  {
+    "id": 48,
+    "theme": "Système institutionnel et politique",
+    "question": "Une personne sans accès à internet veut s'inscrire sur les listes électorales. Où peut-elle s'inscrire ?",
+    "bonne_reponse": "À la mairie de son domicile.",
+    "distracteurs": [
+      "À la préfecture du département uniquement.",
+      "Au tribunal d'instance le plus proche.",
+      "Auprès du conseil régional."
+    ]
+  },
+  {
+    "id": 49,
+    "theme": "Système institutionnel et politique",
+    "question": "À quel âge peut-on devenir électeur ?",
+    "bonne_reponse": "À 18 ans.",
+    "distracteurs": [
+      "16 ans.",
+      "21 ans.",
+      "17 ans, si inscrit au lycée."
+    ]
+  },
+  {
+    "id": 50,
+    "theme": "Système institutionnel et politique",
+    "question": "En France, est-ce obligatoire de voter ?",
+    "bonne_reponse": "Non, le vote est un droit et un devoir civique, mais il n'est pas obligatoire.",
+    "distracteurs": [
+      "Oui, sous peine d'amende en cas d'abstention.",
+      "Oui, mais uniquement pour l'élection présidentielle.",
+      "Non, le vote est réservé aux volontaires inscrits chaque année."
+    ]
+  },
+  {
+    "id": 51,
+    "theme": "Système institutionnel et politique",
+    "question": "A-t-on le droit de ne pas respecter une loi ?",
+    "bonne_reponse": "Non, la loi s'impose à tous.",
+    "distracteurs": [
+      "Oui, si la loi est jugée injuste par le citoyen.",
+      "Oui, pour les lois locales mais pas nationales.",
+      "Seulement en cas de désaccord religieux avec la loi."
+    ]
+  },
+  {
+    "id": 52,
+    "theme": "Système institutionnel et politique",
+    "question": "Comment sont désignés les députés ?",
+    "bonne_reponse": "Ils sont élus au suffrage universel direct, lors des élections législatives.",
+    "distracteurs": [
+      "Ils sont nommés par le Président de la République.",
+      "Ils sont élus au suffrage universel indirect par des grands électeurs.",
+      "Ils sont désignés par les conseils régionaux."
+    ]
+  },
+  {
+    "id": 53,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui vote les lois ?",
+    "bonne_reponse": "Le Parlement, composé de l'Assemblée nationale et du Sénat.",
+    "distracteurs": [
+      "Le Président de la République et son gouvernement.",
+      "Le Conseil constitutionnel.",
+      "Le Conseil d'État."
+    ]
+  },
+  {
+    "id": 54,
+    "theme": "Système institutionnel et politique",
+    "question": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+    "bonne_reponse": "Le pouvoir législatif (fait la loi), le pouvoir exécutif (l'applique) et le pouvoir judiciaire (juge).",
+    "distracteurs": [
+      "Le pouvoir présidentiel, le pouvoir parlementaire et le pouvoir médiatique.",
+      "Le pouvoir législatif, le pouvoir exécutif et le pouvoir religieux.",
+      "Le pouvoir local, le pouvoir national et le pouvoir européen."
+    ]
+  },
+  {
+    "id": 55,
+    "theme": "Système institutionnel et politique",
+    "question": "Qu'est-ce que l'État de droit ?",
+    "bonne_reponse": "Un État où tout le monde est soumis au droit, y compris l'État lui-même.",
+    "distracteurs": [
+      "Un État où seules les institutions publiques sont soumises à la loi.",
+      "Un État dirigé exclusivement par des juristes élus.",
+      "Un État où la loi peut être suspendue en cas de crise par le gouvernement."
+    ]
+  },
+  {
+    "id": 56,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelles sont les durées du mandat du conseil municipal et du maire ?",
+    "bonne_reponse": "6 ans pour les deux.",
+    "distracteurs": [
+      "5 ans pour le conseil municipal, 6 ans pour le maire.",
+      "4 ans pour les deux.",
+      "6 ans pour le conseil municipal, 5 ans pour le maire."
+    ]
+  },
+  {
+    "id": 57,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui est élu lors des élections législatives ?",
+    "bonne_reponse": "Les députés.",
+    "distracteurs": [
+      "Les sénateurs.",
+      "Les conseillers régionaux.",
+      "Les représentants au Parlement européen."
+    ]
+  },
+  {
+    "id": 58,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle est la durée du mandat du Président de la République française ?",
+    "bonne_reponse": "5 ans (quinquennat), renouvelable une fois de suite.",
+    "distracteurs": [
+      "7 ans, non renouvelable.",
+      "5 ans, renouvelable deux fois.",
+      "6 ans, renouvelable une fois."
+    ]
+  },
+  {
+    "id": 59,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle est la durée du mandat des députés ?",
+    "bonne_reponse": "5 ans.",
+    "distracteurs": [
+      "6 ans.",
+      "4 ans.",
+      "7 ans."
+    ]
+  },
+  {
+    "id": 60,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle est la durée du mandat des sénateurs ?",
+    "bonne_reponse": "6 ans.",
+    "distracteurs": [
+      "9 ans.",
+      "5 ans.",
+      "4 ans."
+    ]
+  },
+  {
+    "id": 61,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui dirige l'action du gouvernement ?",
+    "bonne_reponse": "Le Premier ministre.",
+    "distracteurs": [
+      "Le Président de la République.",
+      "Le président de l'Assemblée nationale.",
+      "Le ministre de l'Intérieur."
+    ]
+  },
+  {
+    "id": 62,
+    "theme": "Système institutionnel et politique",
+    "question": "En France, est-ce possible d'adhérer à un parti politique ?",
+    "bonne_reponse": "Oui, librement : c'est une liberté garantie.",
+    "distracteurs": [
+      "Oui, mais uniquement après autorisation de la préfecture.",
+      "Non, réservé aux citoyens de plus de 25 ans.",
+      "Oui, à condition d'être inscrit sur les listes électorales depuis 5 ans."
+    ]
+  },
+  {
+    "id": 63,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui sanctionne l'auteur d'un vol ?",
+    "bonne_reponse": "La justice (un juge, un tribunal).",
+    "distracteurs": [
+      "Le maire de la commune concernée.",
+      "Le préfet du département.",
+      "La police, directement, sans passer par un tribunal."
+    ]
+  },
+  {
+    "id": 64,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui gère les collèges publics ?",
+    "bonne_reponse": "Le département.",
+    "distracteurs": [
+      "La région.",
+      "La commune.",
+      "L'État directement, sans collectivité intermédiaire."
+    ]
+  },
+  {
+    "id": 65,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui gère les écoles primaires et maternelles publiques ?",
+    "bonne_reponse": "La commune.",
+    "distracteurs": [
+      "Le département.",
+      "La région.",
+      "L'État directement, sans collectivité intermédiaire."
+    ]
+  },
+  {
+    "id": 66,
+    "theme": "Système institutionnel et politique",
+    "question": "Comment sont désignés les maires ?",
+    "bonne_reponse": "Ils sont élus par les conseillers municipaux.",
+    "distracteurs": [
+      "Ils sont élus directement par les habitants de la commune.",
+      "Ils sont nommés par le préfet du département.",
+      "Ils sont désignés par le conseil départemental."
+    ]
+  },
+  {
+    "id": 67,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle collectivité territoriale est responsable des transports régionaux ?",
+    "bonne_reponse": "La région.",
+    "distracteurs": [
+      "Le département.",
+      "La commune.",
+      "L'État, via le ministère des Transports."
+    ]
+  },
+  {
+    "id": 68,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle est l'une des voies possibles pour modifier la Constitution ?",
+    "bonne_reponse": "Le référendum (ou le vote du Parlement réuni en Congrès à Versailles).",
+    "distracteurs": [
+      "Une simple décision du Conseil des ministres.",
+      "Un décret présidentiel sans validation parlementaire.",
+      "Un vote du seul Sénat, à la majorité simple."
+    ]
+  },
+  {
+    "id": 69,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui assure l'intérim du président de la République en cas de décès ?",
+    "bonne_reponse": "Le président du Sénat.",
+    "distracteurs": [
+      "Le Premier ministre.",
+      "Le président de l'Assemblée nationale.",
+      "Le président du Conseil constitutionnel."
+    ]
+  },
+  {
+    "id": 70,
+    "theme": "Système institutionnel et politique",
+    "question": "Quel est le rôle du Conseil constitutionnel ?",
+    "bonne_reponse": "Il vérifie que les lois sont conformes à la Constitution.",
+    "distracteurs": [
+      "Il vote les lois avant leur promulgation par le Président.",
+      "Il juge les crimes et délits les plus graves.",
+      "Il nomme les membres du gouvernement."
+    ]
+  },
+  {
+    "id": 71,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle condition est obligatoire pour se présenter à l'élection présidentielle ?",
+    "bonne_reponse": "Être de nationalité française.",
+    "distracteurs": [
+      "Résider en France depuis au moins 10 ans.",
+      "Avoir exercé un mandat électif local auparavant.",
+      "Être âgé d'au moins 23 ans."
+    ]
+  },
+  {
+    "id": 72,
+    "theme": "Système institutionnel et politique",
+    "question": "Combien y a-t-il de départements en France ?",
+    "bonne_reponse": "101 (96 en métropole et 5 outre-mer).",
+    "distracteurs": [
+      "96.",
+      "100.",
+      "103."
+    ]
+  },
+  {
+    "id": 73,
+    "theme": "Système institutionnel et politique",
+    "question": "Comment est organisé le découpage administratif de la France ?",
+    "bonne_reponse": "En régions, départements et communes.",
+    "distracteurs": [
+      "Régions, cantons et villages.",
+      "Départements, arrondissements et provinces.",
+      "Régions, préfectures et municipalités."
+    ]
+  },
+  {
+    "id": 74,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui représente l'État dans un département ?",
+    "bonne_reponse": "Le préfet.",
+    "distracteurs": [
+      "Le maire.",
+      "Le président du conseil départemental.",
+      "Le recteur."
+    ]
+  },
+  {
+    "id": 75,
+    "theme": "Système institutionnel et politique",
+    "question": "Quel est le rôle du Président de la République ?",
+    "bonne_reponse": "Il est le chef de l'État : il garantit le respect de la Constitution, est le chef des armées et nomme le Premier ministre.",
+    "distracteurs": [
+      "Il dirige l'action quotidienne du gouvernement et vote les lois.",
+      "Il représente uniquement la France à l'étranger, sans pouvoir intérieur.",
+      "Il préside le Conseil constitutionnel et nomme les juges."
+    ]
+  },
+  {
+    "id": 76,
+    "theme": "Système institutionnel et politique",
+    "question": "Quel est le rôle du Premier ministre ?",
+    "bonne_reponse": "Il dirige l'action du gouvernement et veille à l'application des lois.",
+    "distracteurs": [
+      "Il est le chef des armées et garant de la Constitution.",
+      "Il représente l'État dans chaque département.",
+      "Il préside le Conseil constitutionnel."
+    ]
+  },
+  {
+    "id": 77,
+    "theme": "Système institutionnel et politique",
+    "question": "Quel est le rôle du Défenseur des droits ?",
+    "bonne_reponse": "Il défend les droits des citoyens face aux administrations et lutte contre les discriminations.",
+    "distracteurs": [
+      "Il juge les litiges entre salariés et employeurs.",
+      "Il représente les citoyens français à l'étranger.",
+      "Il contrôle la conformité des lois à la Constitution."
+    ]
+  },
+  {
+    "id": 78,
+    "theme": "Système institutionnel et politique",
+    "question": "En quelle année la citoyenneté européenne a-t-elle été créée ?",
+    "bonne_reponse": "En 1992, par le traité de Maastricht.",
+    "distracteurs": [
+      "1957, avec le traité de Rome.",
+      "2007, avec le traité de Lisbonne.",
+      "1986, avec l'Acte unique européen."
+    ]
+  },
+  {
+    "id": 79,
+    "theme": "Système institutionnel et politique",
+    "question": "Quel est le dernier État à avoir intégré l'Union européenne en 2013 ?",
+    "bonne_reponse": "La Croatie.",
+    "distracteurs": [
+      "La Serbie.",
+      "L'Albanie.",
+      "La Bulgarie."
+    ]
+  },
+  {
+    "id": 80,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui a composé l'hymne de l'Union européenne ?",
+    "bonne_reponse": "Ludwig van Beethoven (l'Ode à la joie, 9e symphonie).",
+    "distracteurs": [
+      "Wolfgang Amadeus Mozart.",
+      "Johann Sebastian Bach.",
+      "Johannes Brahms."
+    ]
+  },
+  {
+    "id": 81,
+    "theme": "Système institutionnel et politique",
+    "question": "Quand est célébrée la journée de l'Europe ?",
+    "bonne_reponse": "Le 9 mai.",
+    "distracteurs": [
+      "Le 5 mai.",
+      "Le 1er mai.",
+      "Le 9 novembre."
+    ]
+  },
+  {
+    "id": 82,
+    "theme": "Système institutionnel et politique",
+    "question": "Où est le siège de la Banque centrale européenne ?",
+    "bonne_reponse": "À Francfort, en Allemagne.",
+    "distracteurs": [
+      "Bruxelles, en Belgique.",
+      "Luxembourg, au Luxembourg.",
+      "Strasbourg, en France."
+    ]
+  },
+  {
+    "id": 83,
+    "theme": "Système institutionnel et politique",
+    "question": "Où est le siège de la Commission européenne ?",
+    "bonne_reponse": "À Bruxelles, en Belgique.",
+    "distracteurs": [
+      "Strasbourg, en France.",
+      "Luxembourg, au Luxembourg.",
+      "Francfort, en Allemagne."
+    ]
+  },
+  {
+    "id": 84,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui siège au Parlement européen ?",
+    "bonne_reponse": "Les députés européens, élus par les citoyens de l'Union.",
+    "distracteurs": [
+      "Les chefs d'État et de gouvernement des pays membres.",
+      "Des fonctionnaires nommés par chaque État membre.",
+      "Les ministres des Affaires étrangères de chaque pays."
+    ]
+  },
+  {
+    "id": 85,
+    "theme": "Système institutionnel et politique",
+    "question": "Les citoyens de l'Union européenne peuvent-ils voter aux élections locales dans un autre État de l'Union ?",
+    "bonne_reponse": "Oui : un citoyen européen résidant en France peut voter aux élections municipales (et européennes).",
+    "distracteurs": [
+      "Non, seul le vote aux élections européennes leur est ouvert.",
+      "Oui, mais uniquement aux élections présidentielles.",
+      "Non, ce droit est réservé aux ressortissants de l'État concerné."
+    ]
+  },
+  {
+    "id": 86,
+    "theme": "Système institutionnel et politique",
+    "question": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+    "bonne_reponse": "27 États membres.",
+    "distracteurs": [
+      "28.",
+      "25.",
+      "26."
+    ]
+  },
+  {
+    "id": 87,
+    "theme": "Système institutionnel et politique",
+    "question": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+    "bonne_reponse": "En 1992.",
+    "distracteurs": [
+      "1957.",
+      "2007.",
+      "1986."
+    ]
+  },
+  {
+    "id": 88,
+    "theme": "Système institutionnel et politique",
+    "question": "Quel traité concerne la construction de l'Union européenne ?",
+    "bonne_reponse": "Le traité de Maastricht (1992). Les traités de Rome (1957) et de Lisbonne (2007) ont aussi jalonné la construction européenne.",
+    "distracteurs": [
+      "Le traité de Versailles (1919).",
+      "Le traité de Schengen (1985), exclusivement.",
+      "Le traité de l'Élysée (1963)."
+    ]
+  },
+  {
+    "id": 89,
+    "theme": "Système institutionnel et politique",
+    "question": "Quel État a quitté l'Union européenne en 2020 ?",
+    "bonne_reponse": "Le Royaume-Uni (le « Brexit »).",
+    "distracteurs": [
+      "La Norvège.",
+      "La Suisse.",
+      "L'Islande."
+    ]
+  },
+  {
+    "id": 90,
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle est la devise de l'Union européenne ?",
+    "bonne_reponse": "« Unie dans la diversité ».",
+    "distracteurs": [
+      "Ensemble dans la différence.",
+      "Une seule Europe, un seul peuple.",
+      "Unie par la paix et le progrès."
+    ]
+  },
+  {
+    "id": 91,
+    "theme": "Système institutionnel et politique",
+    "question": "Quel est l'hymne de l'Union européenne ?",
+    "bonne_reponse": "L'Ode à la joie, de Beethoven.",
+    "distracteurs": [
+      "La Marseillaise.",
+      "Le Requiem de Mozart.",
+      "La 5e symphonie de Beethoven."
+    ]
+  },
+  {
+    "id": 92,
+    "theme": "Système institutionnel et politique",
+    "question": "De quoi est composé le drapeau européen ?",
+    "bonne_reponse": "De douze étoiles dorées disposées en cercle sur fond bleu.",
+    "distracteurs": [
+      "Vingt-sept étoiles dorées, une pour chaque État membre.",
+      "Douze étoiles argentées sur fond blanc.",
+      "Une couronne d'étoiles bleues sur fond doré."
+    ]
+  },
+  {
+    "id": 93,
+    "theme": "Système institutionnel et politique",
+    "question": "Qui élit les députés européens ?",
+    "bonne_reponse": "Les citoyens de l'Union européenne, au suffrage universel direct.",
+    "distracteurs": [
+      "Les parlements nationaux de chaque État membre.",
+      "Les gouvernements des États membres.",
+      "Le Conseil européen."
+    ]
+  },
+  {
+    "id": 94,
+    "theme": "Système institutionnel et politique",
+    "question": "Où est le siège du Parlement européen ?",
+    "bonne_reponse": "À Strasbourg, en France.",
+    "distracteurs": [
+      "Bruxelles, en Belgique.",
+      "Luxembourg, au Luxembourg.",
+      "Francfort, en Allemagne."
+    ]
+  },
+  {
+    "id": 95,
+    "theme": "Droits et devoirs",
+    "question": "À quoi sert le droit de grève ?",
+    "bonne_reponse": "À défendre des revendications professionnelles (salaires, conditions de travail).",
+    "distracteurs": [
+      "Contester exclusivement des décisions politiques du gouvernement.",
+      "Obtenir la dissolution d'une entreprise en cas de désaccord.",
+      "Remplacer les négociations syndicales par une action judiciaire directe."
+    ]
+  },
+  {
+    "id": 96,
+    "theme": "Droits et devoirs",
+    "question": "Au nom de quoi l'État justifie-t-il la restriction des droits ?",
+    "bonne_reponse": "De l'ordre public et de la sécurité.",
+    "distracteurs": [
+      "L'intérêt économique des grandes entreprises.",
+      "La préservation des traditions religieuses majoritaires.",
+      "La volonté exclusive du gouvernement en place."
+    ]
+  },
+  {
+    "id": 97,
+    "theme": "Droits et devoirs",
+    "question": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'Homme et du Citoyen de 1789 ?",
+    "bonne_reponse": "« Les hommes naissent et demeurent libres et égaux en droits » (article 1er).",
+    "distracteurs": [
+      "« Le pouvoir appartient à celui qui saura le mieux servir la nation. »",
+      "« Chaque citoyen doit obéissance totale à l'État en toutes circonstances. »",
+      "« La liberté de chacun s'arrête où commence le pouvoir de l'État. »"
+    ]
+  },
+  {
+    "id": 98,
+    "theme": "Droits et devoirs",
+    "question": "L'article 4 de la Déclaration de 1789 affirme que « la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui ». Qu'est-ce que cela signifie ?",
+    "bonne_reponse": "Ma liberté s'arrête là où commence celle des autres.",
+    "distracteurs": [
+      "Que je peux faire tout ce que la loi n'interdit pas, même si cela nuit à autrui.",
+      "Que ma liberté est illimitée tant que je respecte les institutions de l'État.",
+      "Que seule la loi peut définir ce qui me nuit, sans référence à autrui."
+    ]
+  },
+  {
+    "id": 99,
+    "theme": "Droits et devoirs",
+    "question": "Que dit l'article 1er de la Constitution française ?",
+    "bonne_reponse": "« La France est une République indivisible, laïque, démocratique et sociale. Elle assure l'égalité devant la loi de tous les citoyens sans distinction d'origine, de race ou de religion. »",
+    "distracteurs": [
+      "« La France est une République indivisible, laïque, démocratique et fédérale. »",
+      "« La France est un État de droit garantissant la liberté, l'égalité et la fraternité de tous. »",
+      "« La France est une République une et indivisible, garantissant l'égalité devant l'impôt. »"
+    ]
+  },
+  {
+    "id": 100,
+    "theme": "Droits et devoirs",
+    "question": "Que garantit la liberté de la presse ?",
+    "bonne_reponse": "Le droit d'informer et de publier librement, sans censure.",
+    "distracteurs": [
+      "Le droit de publier n'importe quelle information sans engager sa responsabilité.",
+      "Le droit exclusif des journalistes accrédités par l'État à s'exprimer publiquement.",
+      "Le droit de diffuser des informations, sous réserve d'un accord préalable du gouvernement."
+    ]
+  },
+  {
+    "id": 101,
+    "theme": "Droits et devoirs",
+    "question": "Que permet la liberté de circulation ?",
+    "bonne_reponse": "De se déplacer librement sur le territoire, d'en sortir et d'y revenir.",
+    "distracteurs": [
+      "Se déplacer librement uniquement à l'intérieur de sa région de résidence.",
+      "Voyager à l'étranger sans autorisation, mais pas circuler librement en France.",
+      "Changer de domicile uniquement avec l'accord de la mairie."
+    ]
+  },
+  {
+    "id": 102,
+    "theme": "Droits et devoirs",
+    "question": "Que signifie être citoyen d'un État ?",
+    "bonne_reponse": "Avoir des droits et des devoirs dans cet État.",
+    "distracteurs": [
+      "Être né sur le territoire de cet État, sans autre condition.",
+      "Payer des impôts dans cet État, sans bénéficier de droits particuliers.",
+      "Adhérer obligatoirement aux valeurs religieuses de cet État."
+    ]
+  },
+  {
+    "id": 103,
+    "theme": "Droits et devoirs",
+    "question": "Que sont les droits fondamentaux ?",
+    "bonne_reponse": "Les droits essentiels garantis à toute personne : liberté, égalité, sûreté, dignité...",
+    "distracteurs": [
+      "Les droits accordés uniquement aux citoyens nés en France.",
+      "Les avantages sociaux accordés selon le niveau de revenu.",
+      "Les droits garantis uniquement pendant la majorité électorale."
+    ]
+  },
+  {
+    "id": 104,
+    "theme": "Droits et devoirs",
+    "question": "Quel droit protège une personne contre une arrestation arbitraire ?",
+    "bonne_reponse": "Le droit à la sûreté.",
+    "distracteurs": [
+      "Le droit à la propriété.",
+      "Le droit de vote.",
+      "Le droit à l'instruction."
+    ]
+  },
+  {
+    "id": 105,
+    "theme": "Droits et devoirs",
+    "question": "Quel est le texte fondateur établissant les droits et les devoirs de chaque citoyen ?",
+    "bonne_reponse": "La Déclaration des droits de l'homme et du citoyen de 1789.",
+    "distracteurs": [
+      "La Constitution de 1958.",
+      "Le Code civil de 1804.",
+      "La Charte de l'environnement de 2004."
+    ]
+  },
+  {
+    "id": 106,
+    "theme": "Droits et devoirs",
+    "question": "Quel texte affirme que tous les hommes naissent libres et égaux en droits ?",
+    "bonne_reponse": "La Déclaration des droits de l'homme et du citoyen de 1789.",
+    "distracteurs": [
+      "La Constitution de la Ve République (1958).",
+      "Le préambule de la Constitution de 1946.",
+      "La Charte des Nations unies (1945)."
+    ]
+  },
+  {
+    "id": 107,
+    "theme": "Droits et devoirs",
+    "question": "Quelle situation est une atteinte à la dignité humaine ?",
+    "bonne_reponse": "L'esclavage (et tout traitement inhumain ou dégradant).",
+    "distracteurs": [
+      "Le paiement d'un salaire minimum légal.",
+      "L'obligation scolaire jusqu'à 16 ans.",
+      "Le service militaire obligatoire."
+    ]
+  },
+  {
+    "id": 108,
+    "theme": "Droits et devoirs",
+    "question": "Qu'est-ce que la liberté d'expression ?",
+    "bonne_reponse": "Le droit d'exprimer librement ses opinions, dans le respect de la loi.",
+    "distracteurs": [
+      "Le droit de dire ou publier n'importe quoi sans aucune limite légale.",
+      "Le droit réservé aux journalistes de s'exprimer publiquement.",
+      "Le droit d'exprimer ses opinions uniquement dans un cadre privé."
+    ]
+  },
+  {
+    "id": 109,
+    "theme": "Droits et devoirs",
+    "question": "Suite à une interpellation par la police, il est possible de :",
+    "bonne_reponse": "Demander l'assistance d'un avocat (et de garder le silence).",
+    "distracteurs": [
+      "Refuser de décliner son identité en toutes circonstances.",
+      "Exiger la présence d'un juge avant toute interpellation.",
+      "Quitter les lieux librement tant qu'aucune charge n'est prouvée."
+    ]
+  },
+  {
+    "id": 110,
+    "theme": "Droits et devoirs",
+    "question": "Tous les citoyens français ont-ils une religion ?",
+    "bonne_reponse": "Non : chacun est libre de croire ou de ne pas croire.",
+    "distracteurs": [
+      "Oui, la religion catholique est reconnue comme religion par défaut.",
+      "Oui, chaque citoyen doit déclarer une religion à sa majorité.",
+      "Non, seuls les citoyens nés à l'étranger peuvent être sans religion."
+    ]
+  },
+  {
+    "id": 111,
+    "theme": "Droits et devoirs",
+    "question": "À quel âge est la majorité numérique en France ?",
+    "bonne_reponse": "15 ans (âge à partir duquel un mineur peut s'inscrire seul sur les réseaux sociaux).",
+    "distracteurs": [
+      "13 ans.",
+      "16 ans.",
+      "18 ans."
+    ]
+  },
+  {
+    "id": 112,
+    "theme": "Droits et devoirs",
+    "question": "Dans lequel de ces endroits est-on autorisé à fumer ?",
+    "bonne_reponse": "Chez soi (dans un lieu privé). Fumer est interdit dans les lieux publics fermés.",
+    "distracteurs": [
+      "Dans les halls d'entrée des immeubles collectifs.",
+      "Dans les cafés et restaurants, en salle.",
+      "Dans les couloirs des établissements scolaires."
+    ]
+  },
+  {
+    "id": 113,
+    "theme": "Droits et devoirs",
+    "question": "En France, la conduite sans permis d'une moto est :",
+    "bonne_reponse": "Un délit, puni par la loi.",
+    "distracteurs": [
+      "Une simple contravention, sans conséquence pénale.",
+      "Une infraction tolérée pour les trajets courts.",
+      "Un acte légal si le conducteur est majeur."
+    ]
+  },
+  {
+    "id": 114,
+    "theme": "Droits et devoirs",
+    "question": "En quoi consiste le devoir de solidarité ?",
+    "bonne_reponse": "Contribuer, notamment par l'impôt, au financement de la protection sociale et de l'aide aux plus fragiles.",
+    "distracteurs": [
+      "Donner personnellement de l'argent aux associations caritatives de son choix.",
+      "Voter systématiquement pour les partis défendant la solidarité nationale.",
+      "Adhérer obligatoirement à une mutuelle privée dès la majorité."
+    ]
+  },
+  {
+    "id": 115,
+    "theme": "Droits et devoirs",
+    "question": "Est-ce légal d'être marié à plusieurs personnes en même temps ?",
+    "bonne_reponse": "Non, la polygamie est interdite en France.",
+    "distracteurs": [
+      "Oui, à condition que tous les conjoints soient d'accord.",
+      "Oui, mais uniquement si le premier mariage a eu lieu à l'étranger.",
+      "Non, sauf dérogation accordée par un juge aux affaires familiales."
+    ]
+  },
+  {
+    "id": 116,
+    "theme": "Droits et devoirs",
+    "question": "Est-ce obligatoire de déclarer ses impôts chaque année en France ?",
+    "bonne_reponse": "Oui, c'est une obligation légale.",
+    "distracteurs": [
+      "Non, seulement pour les revenus supérieurs à un certain seuil.",
+      "Non, c'est une démarche facultative recommandée.",
+      "Oui, mais uniquement une fois tous les deux ans."
+    ]
+  },
+  {
+    "id": 117,
+    "theme": "Droits et devoirs",
+    "question": "Est-il obligatoire de porter secours à une personne en danger ?",
+    "bonne_reponse": "Oui : la non-assistance à personne en danger est punie par la loi.",
+    "distracteurs": [
+      "Non, sauf pour les professionnels de santé en service.",
+      "Oui, mais uniquement si l'on est témoin direct de l'accident.",
+      "Non, il s'agit d'un acte volontaire sans valeur légale."
+    ]
+  },
+  {
+    "id": 118,
+    "theme": "Droits et devoirs",
+    "question": "Être juré d'assises est :",
+    "bonne_reponse": "Un devoir civique obligatoire.",
+    "distracteurs": [
+      "Une démarche volontaire réservée aux juristes.",
+      "Un emploi rémunéré par l'État.",
+      "Une fonction élective renouvelable tous les 6 ans."
+    ]
+  },
+  {
+    "id": 119,
+    "theme": "Droits et devoirs",
+    "question": "La vente d'alcool en France est interdite aux personnes de moins de :",
+    "bonne_reponse": "18 ans.",
+    "distracteurs": [
+      "16 ans.",
+      "21 ans.",
+      "17 ans."
+    ]
+  },
+  {
+    "id": 120,
+    "theme": "Droits et devoirs",
+    "question": "Le non-respect du code de la route est :",
+    "bonne_reponse": "Une infraction sanctionnée par la loi (contravention ou délit).",
+    "distracteurs": [
+      "Une faute uniquement civile, sans sanction pénale.",
+      "Un acte toléré tant qu'aucun accident n'est causé.",
+      "Une infraction sanctionnée uniquement par un simple avertissement oral."
+    ]
+  },
+  {
+    "id": 121,
+    "theme": "Droits et devoirs",
+    "question": "Lequel de ces crimes ou délits peut entraîner la privation des droits civils et politiques par un juge ?",
+    "bonne_reponse": "La fraude électorale (et plus largement les crimes et délits graves, comme la corruption).",
+    "distracteurs": [
+      "Le stationnement gênant répété.",
+      "Le défaut de paiement d'une contravention routière.",
+      "L'absence non justifiée à une convocation administrative."
+    ]
+  },
+  {
+    "id": 122,
+    "theme": "Droits et devoirs",
+    "question": "Pour obtenir une carte d'identité, il faut :",
+    "bonne_reponse": "Être de nationalité française.",
+    "distracteurs": [
+      "Résider en France depuis au moins 5 ans, quelle que soit la nationalité.",
+      "Être titulaire d'un titre de séjour permanent.",
+      "Avoir voté au moins une fois lors d'une élection nationale."
+    ]
+  },
+  {
+    "id": 123,
+    "theme": "Droits et devoirs",
+    "question": "Pour quel motif peut-on limiter la liberté d'expression ?",
+    "bonne_reponse": "L'injure, la diffamation, l'incitation à la haine ou à la violence.",
+    "distracteurs": [
+      "La simple critique du gouvernement en place.",
+      "L'expression d'une opinion politique minoritaire.",
+      "La satire humoristique visant une personnalité publique."
+    ]
+  },
+  {
+    "id": 124,
+    "theme": "Droits et devoirs",
+    "question": "Que doit faire un citoyen s'il est appelé à être juré dans un procès d'assises ?",
+    "bonne_reponse": "Se présenter au tribunal : c'est une obligation (sauf motif grave accepté par la justice).",
+    "distracteurs": [
+      "Se présenter uniquement s'il se sent compétent pour juger l'affaire.",
+      "Refuser s'il connaît personnellement l'une des parties, sans en informer le tribunal.",
+      "Envoyer une lettre d'excuse au tribunal, sans justification particulière."
+    ]
+  },
+  {
+    "id": 125,
+    "theme": "Droits et devoirs",
+    "question": "Quel est l'âge de la majorité civile en France ?",
+    "bonne_reponse": "18 ans.",
+    "distracteurs": [
+      "16 ans.",
+      "21 ans.",
+      "17 ans."
+    ]
+  },
+  {
+    "id": 126,
+    "theme": "Droits et devoirs",
+    "question": "Quel est l'un des devoirs principaux d'un citoyen français ?",
+    "bonne_reponse": "Respecter les lois (ainsi que payer ses impôts et participer à la vie démocratique).",
+    "distracteurs": [
+      "Adhérer à un parti politique dès la majorité.",
+      "Exercer une activité professionnelle salariée.",
+      "Effectuer un service militaire obligatoire."
+    ]
+  },
+  {
+    "id": 127,
+    "theme": "Droits et devoirs",
+    "question": "Quelle est l'infraction la plus grave ?",
+    "bonne_reponse": "Le crime (plus grave que le délit et la contravention).",
+    "distracteurs": [
+      "Le délit.",
+      "La contravention.",
+      "L'infraction administrative."
+    ]
+  },
+  {
+    "id": 128,
+    "theme": "Droits et devoirs",
+    "question": "Qu'est-ce que la citoyenneté numérique ?",
+    "bonne_reponse": "Se comporter de manière responsable et respectueuse sur internet.",
+    "distracteurs": [
+      "Posséder plusieurs comptes vérifiés sur les réseaux sociaux.",
+      "Voter en ligne lors des élections nationales.",
+      "Payer ses impôts par voie dématérialisée."
+    ]
+  },
+  {
+    "id": 129,
+    "theme": "Droits et devoirs",
+    "question": "Qu'est-ce que le devoir de mémoire ?",
+    "bonne_reponse": "Se souvenir des événements tragiques de l'histoire et de leurs victimes, pour éviter qu'ils ne se reproduisent.",
+    "distracteurs": [
+      "Célébrer chaque année les victoires militaires françaises.",
+      "Enseigner uniquement l'histoire contemporaine dans les écoles.",
+      "Ériger des monuments dans chaque commune de France."
+    ]
+  },
+  {
+    "id": 130,
+    "theme": "Droits et devoirs",
+    "question": "Qui peut être appelé à faire partie d'un jury d'assises en France ?",
+    "bonne_reponse": "Tout citoyen français de plus de 23 ans, inscrit sur les listes électorales (tirage au sort).",
+    "distracteurs": [
+      "Tout citoyen français majeur titulaire d'un diplôme universitaire.",
+      "Tout citoyen français de plus de 18 ans, sur simple candidature.",
+      "Uniquement les citoyens ayant déjà exercé une fonction judiciaire."
+    ]
+  },
+  {
+    "id": 131,
+    "theme": "Droits et devoirs",
+    "question": "Une personne est privée de ses droits civils et politiques pendant 5 ans suite à une condamnation. Pendant 5 ans...",
+    "bonne_reponse": "...elle ne peut ni voter ni être élue.",
+    "distracteurs": [
+      "Elle peut voter mais ne peut pas se présenter à une élection.",
+      "Elle peut être élue mais ne peut pas voter.",
+      "Elle conserve tous ses droits civiques sauf celui de porter une arme."
+    ]
+  },
+  {
+    "id": 132,
+    "theme": "Histoire, géographie et culture",
+    "question": "Parmi ces textes, lequel a été adopté sous Napoléon Ier ?",
+    "bonne_reponse": "Le Code civil (1804).",
+    "distracteurs": [
+      "La Constitution de la Ve République.",
+      "Le Code du travail.",
+      "La loi de séparation des Églises et de l'État (1905)."
+    ]
+  },
+  {
+    "id": 133,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui a été président de la Ve République ?",
+    "bonne_reponse": "Charles de Gaulle, le premier ; puis notamment Georges Pompidou, François Mitterrand, Jacques Chirac, Nicolas Sarkozy, François Hollande, Emmanuel Macron.",
+    "distracteurs": [
+      "Vincent Auriol.",
+      "René Coty.",
+      "Raymond Poincaré."
+    ]
+  },
+  {
+    "id": 134,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel est l'objectif des lois scolaires de la IIIe République ?",
+    "bonne_reponse": "Rendre l'école gratuite, laïque et obligatoire (lois Jules Ferry, 1881-1882).",
+    "distracteurs": [
+      "Rendre l'école payante mais accessible à tous les milieux sociaux.",
+      "Instaurer l'enseignement religieux obligatoire dans les écoles publiques.",
+      "Créer les premiers lycées professionnels en France."
+    ]
+  },
+  {
+    "id": 135,
+    "theme": "Histoire, géographie et culture",
+    "question": "Que signifie la date du 14 juillet pour les Français ?",
+    "bonne_reponse": "C'est la fête nationale : elle rappelle la prise de la Bastille en 1789.",
+    "distracteurs": [
+      "Elle célèbre la proclamation de la République, en 1792.",
+      "Elle marque la fin de la Révolution française et le sacre de Napoléon.",
+      "Elle commémore la signature de la Constitution de 1791."
+    ]
+  },
+  {
+    "id": 136,
+    "theme": "Histoire, géographie et culture",
+    "question": "Pourquoi l'année 1958 est-elle importante pour la France ?",
+    "bonne_reponse": "C'est la naissance de la Ve République, avec une nouvelle Constitution.",
+    "distracteurs": [
+      "C'est l'année de la fondation de la IVe République.",
+      "C'est l'année de l'indépendance de l'Algérie.",
+      "C'est l'année du premier référendum sur l'Europe."
+    ]
+  },
+  {
+    "id": 137,
+    "theme": "Histoire, géographie et culture",
+    "question": "Lequel de ces pays est un pays fondateur de l'Union européenne ?",
+    "bonne_reponse": "La France (avec l'Allemagne, l'Italie, la Belgique, les Pays-Bas et le Luxembourg).",
+    "distracteurs": [
+      "L'Espagne.",
+      "Le Royaume-Uni.",
+      "La Pologne."
+    ]
+  },
+  {
+    "id": 138,
+    "theme": "Histoire, géographie et culture",
+    "question": "Simone Veil est une figure importante de l'histoire française. Elle a notamment :",
+    "bonne_reponse": "Fait adopter la loi de 1975 qui légalise l'avortement (IVG). Elle a aussi été la première présidente du Parlement européen élu.",
+    "distracteurs": [
+      "Elle a été la première femme Premier ministre de France.",
+      "Elle a fondé le Mouvement de libération des femmes en 1970.",
+      "Elle a été la première femme élue à la présidence de la République."
+    ]
+  },
+  {
+    "id": 139,
+    "theme": "Histoire, géographie et culture",
+    "question": "Dans quelle région est située une partie des plages du débarquement de 1944 ?",
+    "bonne_reponse": "En Normandie.",
+    "distracteurs": [
+      "En Bretagne.",
+      "En Provence.",
+      "Dans les Hauts-de-France."
+    ]
+  },
+  {
+    "id": 140,
+    "theme": "Histoire, géographie et culture",
+    "question": "Dans quelle ville les rois de France étaient-ils couronnés ?",
+    "bonne_reponse": "À Reims.",
+    "distracteurs": [
+      "Paris.",
+      "Versailles.",
+      "Orléans."
+    ]
+  },
+  {
+    "id": 141,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel roi de France a été guillotiné pendant la Révolution française ?",
+    "bonne_reponse": "Louis XVI (en 1793).",
+    "distracteurs": [
+      "Louis XV.",
+      "Louis XVIII.",
+      "Charles X."
+    ]
+  },
+  {
+    "id": 142,
+    "theme": "Histoire, géographie et culture",
+    "question": "En quelle année a débuté la Révolution française ?",
+    "bonne_reponse": "En 1789.",
+    "distracteurs": [
+      "1799.",
+      "1804.",
+      "1792."
+    ]
+  },
+  {
+    "id": 143,
+    "theme": "Histoire, géographie et culture",
+    "question": "En quelle année Napoléon Ier est-il devenu empereur ?",
+    "bonne_reponse": "En 1804.",
+    "distracteurs": [
+      "1799.",
+      "1789.",
+      "1815."
+    ]
+  },
+  {
+    "id": 144,
+    "theme": "Histoire, géographie et culture",
+    "question": "Lequel de ces personnages a un lien avec la République française ?",
+    "bonne_reponse": "Marianne, qui personnifie la République.",
+    "distracteurs": [
+      "Jeanne d'Arc.",
+      "Clovis.",
+      "Vercingétorix."
+    ]
+  },
+  {
+    "id": 145,
+    "theme": "Histoire, géographie et culture",
+    "question": "De quand date l'appel à la résistance du général de Gaulle ?",
+    "bonne_reponse": "Du 18 juin 1940 (appel lancé depuis Londres).",
+    "distracteurs": [
+      "Le 6 juin 1944.",
+      "Le 11 novembre 1940.",
+      "Le 3 septembre 1939."
+    ]
+  },
+  {
+    "id": 146,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qu'est-ce que la Shoah ?",
+    "bonne_reponse": "Le génocide des Juifs d'Europe par l'Allemagne nazie pendant la Seconde Guerre mondiale.",
+    "distracteurs": [
+      "La déportation des prisonniers politiques français en 1940.",
+      "Le massacre des populations civiles pendant la Première Guerre mondiale.",
+      "La persécution des résistants par le régime de Vichy."
+    ]
+  },
+  {
+    "id": 147,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel pays a été une colonie française ?",
+    "bonne_reponse": "L'Algérie, par exemple (comme le Sénégal, le Vietnam ou Madagascar).",
+    "distracteurs": [
+      "Le Brésil.",
+      "L'Éthiopie.",
+      "La Thaïlande."
+    ]
+  },
+  {
+    "id": 148,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui a rendu l'école gratuite, laïque et obligatoire ?",
+    "bonne_reponse": "Jules Ferry (lois de 1881 et 1882).",
+    "distracteurs": [
+      "Victor Hugo.",
+      "Léon Gambetta.",
+      "Jean Jaurès."
+    ]
+  },
+  {
+    "id": 149,
+    "theme": "Histoire, géographie et culture",
+    "question": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+    "bonne_reponse": "Depuis 1962 (première élection en 1965).",
+    "distracteurs": [
+      "Depuis 1958.",
+      "Depuis 1965.",
+      "Depuis 1968."
+    ]
+  },
+  {
+    "id": 150,
+    "theme": "Histoire, géographie et culture",
+    "question": "En quelle année l'Union européenne a-t-elle été fondée ?",
+    "bonne_reponse": "En 1992, avec le traité de Maastricht.",
+    "distracteurs": [
+      "1957.",
+      "1986.",
+      "2007."
+    ]
+  },
+  {
+    "id": 151,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quand a eu lieu la Seconde Guerre mondiale ?",
+    "bonne_reponse": "De 1939 à 1945.",
+    "distracteurs": [
+      "1914-1918.",
+      "1936-1940.",
+      "1940-1946."
+    ]
+  },
+  {
+    "id": 152,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quand a eu lieu la Première Guerre mondiale ?",
+    "bonne_reponse": "De 1914 à 1918.",
+    "distracteurs": [
+      "1870-1871.",
+      "1939-1945.",
+      "1912-1916."
+    ]
+  },
+  {
+    "id": 153,
+    "theme": "Histoire, géographie et culture",
+    "question": "Sous quel président a été abolie la peine de mort en France ?",
+    "bonne_reponse": "Sous François Mitterrand, en 1981 (loi portée par Robert Badinter).",
+    "distracteurs": [
+      "Sous Valéry Giscard d'Estaing.",
+      "Sous Jacques Chirac.",
+      "Sous Georges Pompidou."
+    ]
+  },
+  {
+    "id": 154,
+    "theme": "Histoire, géographie et culture",
+    "question": "Que célèbre-t-on le 8 mai ?",
+    "bonne_reponse": "La victoire des Alliés et la fin de la Seconde Guerre mondiale en Europe (8 mai 1945).",
+    "distracteurs": [
+      "L'armistice de la Première Guerre mondiale.",
+      "La libération de Paris.",
+      "La capitulation du Japon."
+    ]
+  },
+  {
+    "id": 155,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle est la première étape de la construction européenne en 1951 ?",
+    "bonne_reponse": "La création de la CECA, la Communauté européenne du charbon et de l'acier.",
+    "distracteurs": [
+      "La Communauté économique européenne (CEE).",
+      "Le traité de Rome.",
+      "L'Union de l'Europe occidentale (UEO)."
+    ]
+  },
+  {
+    "id": 156,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+    "bonne_reponse": "Jean Moulin.",
+    "distracteurs": [
+      "Philippe Pétain.",
+      "Pierre Laval.",
+      "Charles Maurras."
+    ]
+  },
+  {
+    "id": 157,
+    "theme": "Histoire, géographie et culture",
+    "question": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
+    "bonne_reponse": "À l'armistice de 1918, qui met fin à la Première Guerre mondiale.",
+    "distracteurs": [
+      "L'armistice de 1945 mettant fin à la Seconde Guerre mondiale.",
+      "La déclaration de guerre de 1914.",
+      "La signature du traité de Versailles."
+    ]
+  },
+  {
+    "id": 158,
+    "theme": "Histoire, géographie et culture",
+    "question": "Depuis quand l'esclavage a-t-il été aboli en France ?",
+    "bonne_reponse": "Depuis 1848.",
+    "distracteurs": [
+      "1794.",
+      "1815.",
+      "1870."
+    ]
+  },
+  {
+    "id": 159,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui a aboli l'esclavage en France ?",
+    "bonne_reponse": "Victor Schœlcher (décret d'abolition de 1848).",
+    "distracteurs": [
+      "Victor Hugo.",
+      "Jules Ferry.",
+      "Léon Gambetta."
+    ]
+  },
+  {
+    "id": 160,
+    "theme": "Histoire, géographie et culture",
+    "question": "Depuis quelle année l'école publique est-elle gratuite ?",
+    "bonne_reponse": "Depuis 1881 (loi Jules Ferry).",
+    "distracteurs": [
+      "1882.",
+      "1905.",
+      "1936."
+    ]
+  },
+  {
+    "id": 161,
+    "theme": "Histoire, géographie et culture",
+    "question": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+    "bonne_reponse": "Elles ont obtenu le droit de vote (premier vote en 1945).",
+    "distracteurs": [
+      "Elles ont obtenu le droit à l'égalité salariale.",
+      "Elles ont obtenu le droit d'exercer un emploi sans autorisation du mari.",
+      "Elles ont obtenu le droit de divorcer librement."
+    ]
+  },
+  {
+    "id": 162,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle organisation a été créée en 1945 après la Seconde Guerre mondiale ?",
+    "bonne_reponse": "L'ONU, l'Organisation des Nations unies.",
+    "distracteurs": [
+      "L'Union européenne.",
+      "L'OTAN.",
+      "Le Conseil de l'Europe."
+    ]
+  },
+  {
+    "id": 163,
+    "theme": "Histoire, géographie et culture",
+    "question": "En quelle année l'euro est-il devenu la monnaie officielle de la France ?",
+    "bonne_reponse": "En 2002 (mise en circulation des pièces et billets).",
+    "distracteurs": [
+      "1999.",
+      "1992.",
+      "2007."
+    ]
+  },
+  {
+    "id": 164,
+    "theme": "Histoire, géographie et culture",
+    "question": "Lors de la Seconde Guerre mondiale, à quelle date la ville de Paris a-t-elle été libérée ?",
+    "bonne_reponse": "Le 25 août 1944.",
+    "distracteurs": [
+      "6 juin 1944.",
+      "8 mai 1945.",
+      "15 août 1944."
+    ]
+  },
+  {
+    "id": 165,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel était le principal port français impliqué dans la traite négrière au XVIIIe siècle ?",
+    "bonne_reponse": "Nantes.",
+    "distracteurs": [
+      "Marseille.",
+      "Bordeaux.",
+      "Le Havre."
+    ]
+  },
+  {
+    "id": 166,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel célèbre philosophe des Lumières a dénoncé l'esclavage ?",
+    "bonne_reponse": "Montesquieu (Voltaire et Condorcet l'ont également dénoncé).",
+    "distracteurs": [
+      "Jean-Jacques Rousseau.",
+      "Denis Diderot.",
+      "René Descartes."
+    ]
+  },
+  {
+    "id": 167,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle œuvre a été écrite par Victor Hugo ?",
+    "bonne_reponse": "Les Misérables (il a aussi écrit Notre-Dame de Paris).",
+    "distracteurs": [
+      "Le Rouge et le Noir.",
+      "Madame Bovary.",
+      "Les Fleurs du mal."
+    ]
+  },
+  {
+    "id": 168,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel peintre est français ?",
+    "bonne_reponse": "Claude Monet (comme Renoir, Cézanne, Delacroix...).",
+    "distracteurs": [
+      "Pablo Picasso.",
+      "Vincent van Gogh.",
+      "Rembrandt."
+    ]
+  },
+  {
+    "id": 169,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel plat est une spécialité de la cuisine française ?",
+    "bonne_reponse": "Le bœuf bourguignon (comme la ratatouille, la quiche lorraine ou le pot-au-feu).",
+    "distracteurs": [
+      "La paella.",
+      "Le goulasch.",
+      "Le risotto."
+    ]
+  },
+  {
+    "id": 170,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Marie Curie ?",
+    "bonne_reponse": "Une scientifique (physicienne et chimiste), deux fois prix Nobel.",
+    "distracteurs": [
+      "Une résistante française pendant la Seconde Guerre mondiale.",
+      "Une écrivaine française du XIXe siècle.",
+      "Une femme politique, première ministre française."
+    ]
+  },
+  {
+    "id": 171,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui a peint « La Liberté guidant le peuple » ?",
+    "bonne_reponse": "Eugène Delacroix.",
+    "distracteurs": [
+      "Théodore Géricault.",
+      "Jacques-Louis David.",
+      "Gustave Courbet."
+    ]
+  },
+  {
+    "id": 172,
+    "theme": "Histoire, géographie et culture",
+    "question": "Dans quel grand musée parisien est exposée la Joconde ?",
+    "bonne_reponse": "Au musée du Louvre.",
+    "distracteurs": [
+      "Le musée d'Orsay.",
+      "Le Centre Pompidou.",
+      "Le musée de l'Orangerie."
+    ]
+  },
+  {
+    "id": 173,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel château célèbre se trouve près de Paris et symbolise le pouvoir royal de Louis XIV ?",
+    "bonne_reponse": "Le château de Versailles.",
+    "distracteurs": [
+      "Le château de Fontainebleau.",
+      "Le château de Chambord.",
+      "Le château de Vincennes."
+    ]
+  },
+  {
+    "id": 174,
+    "theme": "Histoire, géographie et culture",
+    "question": "Où peut-on voir des peintures préhistoriques en France ?",
+    "bonne_reponse": "Dans la grotte de Lascaux, en Dordogne.",
+    "distracteurs": [
+      "La grotte Chauvet, en Ardèche.",
+      "La grotte de Niaux, en Ariège.",
+      "La grotte du Pech Merle, dans le Lot."
+    ]
+  },
+  {
+    "id": 175,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel peintre célèbre a peint les Nymphéas ?",
+    "bonne_reponse": "Claude Monet.",
+    "distracteurs": [
+      "Auguste Renoir.",
+      "Paul Cézanne.",
+      "Edgar Degas."
+    ]
+  },
+  {
+    "id": 176,
+    "theme": "Histoire, géographie et culture",
+    "question": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?",
+    "bonne_reponse": "Pendant les Journées européennes du patrimoine, en septembre.",
+    "distracteurs": [
+      "La Fête de la musique, en juin.",
+      "La Nuit des musées, en mai.",
+      "La Fête du cinéma, en juillet."
+    ]
+  },
+  {
+    "id": 177,
+    "theme": "Histoire, géographie et culture",
+    "question": "Que symbolise le 1er mai ?",
+    "bonne_reponse": "La fête du Travail.",
+    "distracteurs": [
+      "La fête de l'Europe.",
+      "La fête de la Libération.",
+      "La fête du Muguet, sans lien avec le travail."
+    ]
+  },
+  {
+    "id": 178,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Monsieur Rouget de Lisle ?",
+    "bonne_reponse": "L'auteur de La Marseillaise (1792).",
+    "distracteurs": [
+      "Le compositeur de l'hymne européen.",
+      "Un général de la Révolution française.",
+      "Le premier maire de Strasbourg élu."
+    ]
+  },
+  {
+    "id": 179,
+    "theme": "Histoire, géographie et culture",
+    "question": "À quelle occasion a été construite la Tour Eiffel ?",
+    "bonne_reponse": "Pour l'Exposition universelle de Paris en 1889.",
+    "distracteurs": [
+      "Les Jeux olympiques de Paris de 1900.",
+      "Le sacre de Napoléon Ier.",
+      "L'inauguration du métro parisien."
+    ]
+  },
+  {
+    "id": 180,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+    "bonne_reponse": "Les Alpes.",
+    "distracteurs": [
+      "Les Pyrénées.",
+      "Le Jura.",
+      "Le Massif central."
+    ]
+  },
+  {
+    "id": 181,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Molière ?",
+    "bonne_reponse": "Un auteur de théâtre du XVIIe siècle (L'Avare, Le Malade imaginaire).",
+    "distracteurs": [
+      "Un poète du XIXe siècle.",
+      "Un philosophe des Lumières.",
+      "Un peintre classique du XVIIe siècle."
+    ]
+  },
+  {
+    "id": 182,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Charles Baudelaire ?",
+    "bonne_reponse": "Un poète du XIXe siècle (Les Fleurs du mal).",
+    "distracteurs": [
+      "Un romancier du XVIIIe siècle.",
+      "Un dramaturge du XVIIe siècle.",
+      "Un philosophe des Lumières."
+    ]
+  },
+  {
+    "id": 183,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était George Sand ?",
+    "bonne_reponse": "Une écrivaine du XIXe siècle.",
+    "distracteurs": [
+      "Une peintre impressionniste.",
+      "Une scientifique du XIXe siècle.",
+      "Une résistante de la Seconde Guerre mondiale."
+    ]
+  },
+  {
+    "id": 184,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Simone de Beauvoir ?",
+    "bonne_reponse": "Une écrivaine et philosophe féministe (Le Deuxième Sexe).",
+    "distracteurs": [
+      "Une résistante française exécutée en 1944.",
+      "La première femme ministre de la Ve République.",
+      "Une scientifique, prix Nobel de physique."
+    ]
+  },
+  {
+    "id": 185,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Albert Camus ?",
+    "bonne_reponse": "Un écrivain, prix Nobel de littérature (L'Étranger, La Peste).",
+    "distracteurs": [
+      "Un peintre impressionniste du XIXe siècle.",
+      "Un homme politique de la IVe République.",
+      "Un compositeur du XXe siècle."
+    ]
+  },
+  {
+    "id": 186,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Marguerite Yourcenar ?",
+    "bonne_reponse": "Une écrivaine, première femme élue à l'Académie française (1980).",
+    "distracteurs": [
+      "La première femme prix Nobel de littérature française.",
+      "La première femme ministre de la Culture.",
+      "La première femme élue au Parlement européen."
+    ]
+  },
+  {
+    "id": 187,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Paul Cézanne ?",
+    "bonne_reponse": "Un peintre français (précurseur de la peinture moderne).",
+    "distracteurs": [
+      "Un sculpteur du XIXe siècle.",
+      "Un architecte du Second Empire.",
+      "Un écrivain naturaliste."
+    ]
+  },
+  {
+    "id": 188,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Auguste Rodin ?",
+    "bonne_reponse": "Un sculpteur (Le Penseur).",
+    "distracteurs": [
+      "Un peintre impressionniste.",
+      "Un architecte du XIXe siècle.",
+      "Un photographe pionnier du XIXe siècle."
+    ]
+  },
+  {
+    "id": 189,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était un célèbre compositeur français ?",
+    "bonne_reponse": "Claude Debussy (comme Maurice Ravel, Georges Bizet ou Hector Berlioz).",
+    "distracteurs": [
+      "Frédéric Chopin.",
+      "Johannes Brahms.",
+      "Richard Wagner."
+    ]
+  },
+  {
+    "id": 190,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était Auguste Renoir ?",
+    "bonne_reponse": "Un peintre impressionniste.",
+    "distracteurs": [
+      "Un sculpteur académique du XIXe siècle.",
+      "Un peintre classique du XVIIIe siècle.",
+      "Un architecte de la Belle Époque."
+    ]
+  },
+  {
+    "id": 191,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel musée est situé à Paris ?",
+    "bonne_reponse": "Le musée du Louvre (comme le musée d'Orsay ou le Centre Pompidou).",
+    "distracteurs": [
+      "Le Prado.",
+      "Le British Museum.",
+      "Le musée de l'Ermitage."
+    ]
+  },
+  {
+    "id": 192,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel monument historique se trouve sur une île en Normandie ?",
+    "bonne_reponse": "Le Mont-Saint-Michel.",
+    "distracteurs": [
+      "Le château de Chambord.",
+      "La cathédrale de Chartres.",
+      "Le château d'If."
+    ]
+  },
+  {
+    "id": 193,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
+    "bonne_reponse": "Marseille ou Lyon, par exemple (avec Paris, Toulouse, Nice, Nantes, Bordeaux, Lille...).",
+    "distracteurs": [
+      "Clermont-Ferrand.",
+      "Dijon.",
+      "Limoges."
+    ]
+  },
+  {
+    "id": 194,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle île fait partie des Antilles françaises ?",
+    "bonne_reponse": "La Guadeloupe (et la Martinique).",
+    "distracteurs": [
+      "Cuba.",
+      "La Barbade.",
+      "Trinité-et-Tobago."
+    ]
+  },
+  {
+    "id": 195,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle île est française ?",
+    "bonne_reponse": "La Corse.",
+    "distracteurs": [
+      "La Sardaigne.",
+      "La Sicile.",
+      "Malte."
+    ]
+  },
+  {
+    "id": 196,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle est la plus haute montagne de France ?",
+    "bonne_reponse": "Le mont Blanc (environ 4 806 mètres), dans les Alpes.",
+    "distracteurs": [
+      "Le pic du Midi de Bigorre.",
+      "La Barre des Écrins.",
+      "Le Mont Ventoux."
+    ]
+  },
+  {
+    "id": 197,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle île française est située dans l'océan Indien ?",
+    "bonne_reponse": "La Réunion (et Mayotte).",
+    "distracteurs": [
+      "Madagascar.",
+      "Maurice.",
+      "Les Seychelles."
+    ]
+  },
+  {
+    "id": 198,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel département français a une frontière avec le Brésil ?",
+    "bonne_reponse": "La Guyane.",
+    "distracteurs": [
+      "La Martinique.",
+      "La Guadeloupe.",
+      "La Réunion."
+    ]
+  },
+  {
+    "id": 199,
+    "theme": "Histoire, géographie et culture",
+    "question": "De quelle ville française décolle la fusée Ariane ?",
+    "bonne_reponse": "De Kourou, en Guyane.",
+    "distracteurs": [
+      "Cayenne, en Guyane.",
+      "Fort-de-France, en Martinique.",
+      "Saint-Denis, à la Réunion."
+    ]
+  },
+  {
+    "id": 200,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle mer ou océan borde la France métropolitaine ?",
+    "bonne_reponse": "La Manche, l'océan Atlantique et la mer Méditerranée (ainsi que la mer du Nord).",
+    "distracteurs": [
+      "La mer Noire, l'Atlantique et la Méditerranée.",
+      "La mer Baltique et l'océan Atlantique.",
+      "La mer Adriatique et la Manche."
+    ]
+  },
+  {
+    "id": 201,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle mer se situe entre la France et l'Angleterre ?",
+    "bonne_reponse": "La Manche.",
+    "distracteurs": [
+      "La mer du Nord.",
+      "La mer Celtique.",
+      "L'océan Atlantique."
+    ]
+  },
+  {
+    "id": 202,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle île est un département d'outre-mer français ?",
+    "bonne_reponse": "La Réunion (comme la Guadeloupe, la Martinique et Mayotte).",
+    "distracteurs": [
+      "Maurice.",
+      "Madagascar.",
+      "Les Comores."
+    ]
+  },
+  {
+    "id": 203,
+    "theme": "Histoire, géographie et culture",
+    "question": "Qu'est-ce que la France d'outre-mer ?",
+    "bonne_reponse": "L'ensemble des territoires français situés hors du continent européen.",
+    "distracteurs": [
+      "Les anciennes colonies françaises devenues indépendantes.",
+      "Les territoires sous protectorat français en Afrique.",
+      "Les régions frontalières de la France métropolitaine."
+    ]
+  },
+  {
+    "id": 204,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle est la population approximative de la France en 2025 ?",
+    "bonne_reponse": "Environ 68 millions d'habitants.",
+    "distracteurs": [
+      "Environ 60 millions.",
+      "Environ 75 millions.",
+      "Environ 55 millions."
+    ]
+  },
+  {
+    "id": 205,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel est le principal port maritime de France ?",
+    "bonne_reponse": "Marseille.",
+    "distracteurs": [
+      "Le Havre.",
+      "Bordeaux.",
+      "Nantes-Saint-Nazaire."
+    ]
+  },
+  {
+    "id": 206,
+    "theme": "Histoire, géographie et culture",
+    "question": "Combien y a-t-il de régions en France métropolitaine ?",
+    "bonne_reponse": "13 régions (18 avec les régions d'outre-mer).",
+    "distracteurs": [
+      "12.",
+      "22.",
+      "18."
+    ]
+  },
+  {
+    "id": 207,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle chaîne de montagnes est située entre la France et l'Espagne ?",
+    "bonne_reponse": "Les Pyrénées.",
+    "distracteurs": [
+      "Les Alpes.",
+      "Le Massif central.",
+      "Le Jura."
+    ]
+  },
+  {
+    "id": 208,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle île française se trouve au sud-est du continent africain ?",
+    "bonne_reponse": "La Réunion, dans l'océan Indien.",
+    "distracteurs": [
+      "La Guadeloupe.",
+      "La Martinique.",
+      "La Nouvelle-Calédonie."
+    ]
+  },
+  {
+    "id": 209,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
+    "bonne_reponse": "Lyon.",
+    "distracteurs": [
+      "Grenoble.",
+      "Clermont-Ferrand.",
+      "Saint-Étienne."
+    ]
+  },
+  {
+    "id": 210,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel est le chef-lieu de la région Bretagne ?",
+    "bonne_reponse": "Rennes.",
+    "distracteurs": [
+      "Brest.",
+      "Nantes.",
+      "Quimper."
+    ]
+  },
+  {
+    "id": 211,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel est le chef-lieu de la région Provence-Alpes-Côte d'Azur ?",
+    "bonne_reponse": "Marseille.",
+    "distracteurs": [
+      "Nice.",
+      "Toulon.",
+      "Aix-en-Provence."
+    ]
+  },
+  {
+    "id": 212,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel est le 101e département français depuis 2011 ?",
+    "bonne_reponse": "Mayotte.",
+    "distracteurs": [
+      "La Réunion.",
+      "La Guyane.",
+      "Saint-Martin."
+    ]
+  },
+  {
+    "id": 213,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle région française est réputée pour ses stations de ski ?",
+    "bonne_reponse": "Auvergne-Rhône-Alpes (les Alpes).",
+    "distracteurs": [
+      "Occitanie.",
+      "Provence-Alpes-Côte d'Azur.",
+      "Bourgogne-Franche-Comté."
+    ]
+  },
+  {
+    "id": 214,
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel fleuve traverse Paris ?",
+    "bonne_reponse": "La Seine.",
+    "distracteurs": [
+      "La Loire.",
+      "La Marne.",
+      "L'Oise."
+    ]
+  },
+  {
+    "id": 215,
+    "theme": "Vivre dans la société française",
+    "question": "Où faut-il déclarer la naissance d'un enfant ?",
+    "bonne_reponse": "À la mairie du lieu de naissance (service d'état civil).",
+    "distracteurs": [
+      "À la mairie du domicile des parents, quel que soit le lieu de naissance.",
+      "À la préfecture du département de naissance.",
+      "Auprès de la Caisse d'allocations familiales."
+    ]
+  },
+  {
+    "id": 216,
+    "theme": "Vivre dans la société française",
+    "question": "Quelle action peut réaliser le locataire d'un logement sans l'autorisation du propriétaire ?",
+    "bonne_reponse": "Décorer ou repeindre son logement (les petits aménagements ne nécessitent pas d'autorisation, contrairement aux gros travaux).",
+    "distracteurs": [
+      "Abattre une cloison intérieure du logement.",
+      "Sous-louer librement le logement à un tiers.",
+      "Modifier l'installation électrique du logement."
+    ]
+  },
+  {
+    "id": 217,
+    "theme": "Vivre dans la société française",
+    "question": "Quel mariage est reconnu légalement ?",
+    "bonne_reponse": "Le mariage civil, célébré en mairie. Un mariage religieux seul n'a pas de valeur légale.",
+    "distracteurs": [
+      "Le mariage religieux, célébré à l'église, à la synagogue ou à la mosquée.",
+      "Le mariage coutumier, reconnu par la communauté d'origine des époux.",
+      "Tout mariage célébré à l'étranger, sans formalité en France."
+    ]
+  },
+  {
+    "id": 218,
+    "theme": "Vivre dans la société française",
+    "question": "Le stationnement sur une place réservée aux personnes handicapées :",
+    "bonne_reponse": "Est interdit sans carte de stationnement et puni d'une amende de 135 euros.",
+    "distracteurs": [
+      "Autorisé pendant moins de 30 minutes, sans carte de stationnement.",
+      "Interdit uniquement en centre-ville, toléré ailleurs.",
+      "Autorisé le week-end, en dehors des heures d'ouverture des commerces."
+    ]
+  },
+  {
+    "id": 219,
+    "theme": "Vivre dans la société française",
+    "question": "Si une machine à laver est cassée, il est possible de :",
+    "bonne_reponse": "La faire réparer plutôt que de la jeter.",
+    "distracteurs": [
+      "La jeter directement, faute de solution.",
+      "La déposer uniquement en déchetterie, sans autre option.",
+      "La revendre obligatoirement avant tout remplacement."
+    ]
+  },
+  {
+    "id": 220,
+    "theme": "Vivre dans la société française",
+    "question": "Dans quel cas faut-il déclarer son enfant au service d'état civil ?",
+    "bonne_reponse": "À chaque naissance : toute naissance doit obligatoirement être déclarée.",
+    "distracteurs": [
+      "Uniquement pour le premier enfant du foyer.",
+      "Seulement si les parents ne sont pas mariés.",
+      "Uniquement si l'enfant est né dans un établissement public."
+    ]
+  },
+  {
+    "id": 221,
+    "theme": "Vivre dans la société française",
+    "question": "Quand faut-il déclarer son enfant au service d'état civil ?",
+    "bonne_reponse": "Dans les 5 jours qui suivent la naissance.",
+    "distracteurs": [
+      "Dans les 3 jours suivant la naissance.",
+      "Dans le mois suivant la naissance.",
+      "Dans les 10 jours suivant la naissance."
+    ]
+  },
+  {
+    "id": 222,
+    "theme": "Vivre dans la société française",
+    "question": "Quel numéro d'urgence permet d'appeler la police ?",
+    "bonne_reponse": "Le 17.",
+    "distracteurs": [
+      "Le 15.",
+      "Le 18.",
+      "Le 119."
+    ]
+  },
+  {
+    "id": 223,
+    "theme": "Vivre dans la société française",
+    "question": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+    "bonne_reponse": "Le 15.",
+    "distracteurs": [
+      "Le 17.",
+      "Le 18.",
+      "Le 114."
+    ]
+  },
+  {
+    "id": 224,
+    "theme": "Vivre dans la société française",
+    "question": "Auprès de quelle institution les parents peuvent-ils inscrire leurs enfants à l'école publique ?",
+    "bonne_reponse": "La mairie.",
+    "distracteurs": [
+      "La préfecture.",
+      "Le rectorat directement.",
+      "La caisse d'allocations familiales."
+    ]
+  },
+  {
+    "id": 225,
+    "theme": "Vivre dans la société française",
+    "question": "En cas de divorce, qui exerce l'autorité parentale ?",
+    "bonne_reponse": "Les deux parents, en commun (sauf décision contraire du juge).",
+    "distracteurs": [
+      "Automatiquement la mère, sauf décision contraire du juge.",
+      "Automatiquement le parent qui a la garde principale de l'enfant.",
+      "Le parent qui perçoit les allocations familiales."
+    ]
+  },
+  {
+    "id": 226,
+    "theme": "Vivre dans la société française",
+    "question": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
+    "bonne_reponse": "L'aide juridictionnelle.",
+    "distracteurs": [
+      "L'assurance protection juridique obligatoire.",
+      "Le fonds de garantie des victimes.",
+      "La commission de surendettement."
+    ]
+  },
+  {
+    "id": 227,
+    "theme": "Vivre dans la société française",
+    "question": "Qui peut demander le divorce de personnes mariées ?",
+    "bonne_reponse": "L'un des époux ou les deux ensemble.",
+    "distracteurs": [
+      "Seul l'époux ayant initié la demande initiale de mariage.",
+      "Uniquement les deux époux conjointement, jamais un seul.",
+      "Un membre de la famille proche, en cas de mésentente grave."
+    ]
+  },
+  {
+    "id": 228,
+    "theme": "Vivre dans la société française",
+    "question": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
+    "bonne_reponse": "L'Assurance maladie (la CPAM).",
+    "distracteurs": [
+      "La mutuelle complémentaire uniquement.",
+      "Le centre communal d'action sociale.",
+      "La Caisse d'allocations familiales."
+    ]
+  },
+  {
+    "id": 229,
+    "theme": "Vivre dans la société française",
+    "question": "La contraception :",
+    "bonne_reponse": "Est libre, et gratuite pour les personnes de moins de 26 ans.",
+    "distracteurs": [
+      "Libre, mais payante quel que soit l'âge.",
+      "Soumise à autorisation parentale jusqu'à 18 ans.",
+      "Gratuite uniquement pour les personnes mariées."
+    ]
+  },
+  {
+    "id": 230,
+    "theme": "Vivre dans la société française",
+    "question": "Qu'est-ce que le principe de confidentialité dans le domaine de la santé ?",
+    "bonne_reponse": "Le secret médical : les professionnels de santé n'ont pas le droit de divulguer les informations sur leurs patients.",
+    "distracteurs": [
+      "L'obligation pour le patient de garder confidentiel son propre dossier médical.",
+      "Le droit du patient à consulter le dossier médical d'un tiers.",
+      "L'obligation de transmettre les données de santé à l'employeur."
+    ]
+  },
+  {
+    "id": 231,
+    "theme": "Vivre dans la société française",
+    "question": "À quoi sert la carte Vitale ?",
+    "bonne_reponse": "À justifier ses droits à l'Assurance maladie et à obtenir le remboursement des frais de santé.",
+    "distracteurs": [
+      "Payer directement les consultations médicales sans avance de frais, dans tous les cas.",
+      "Accéder aux dossiers médicaux de sa famille.",
+      "Justifier son identité auprès de toutes les administrations."
+    ]
+  },
+  {
+    "id": 232,
+    "theme": "Vivre dans la société française",
+    "question": "À quoi sert une mutuelle santé ?",
+    "bonne_reponse": "À compléter les remboursements de l'Assurance maladie.",
+    "distracteurs": [
+      "Remplacer entièrement l'Assurance maladie obligatoire.",
+      "Financer uniquement les arrêts de travail.",
+      "Garantir un revenu en cas de perte d'emploi."
+    ]
+  },
+  {
+    "id": 233,
+    "theme": "Vivre dans la société française",
+    "question": "Qu'est-ce que le tiers payant ?",
+    "bonne_reponse": "Un dispositif qui permet de ne pas avancer les frais de santé.",
+    "distracteurs": [
+      "Un dispositif de remboursement différé sur plusieurs mois.",
+      "Une aide financière réservée aux personnes sans emploi.",
+      "Un crédit accordé par les mutuelles pour les soins coûteux."
+    ]
+  },
+  {
+    "id": 234,
+    "theme": "Vivre dans la société française",
+    "question": "L'inscription à l'Assurance maladie est :",
+    "bonne_reponse": "Obligatoire.",
+    "distracteurs": [
+      "Facultative, réservée aux personnes sans emploi.",
+      "Obligatoire uniquement pour les indépendants.",
+      "Automatique uniquement pour les fonctionnaires."
+    ]
+  },
+  {
+    "id": 235,
+    "theme": "Vivre dans la société française",
+    "question": "L'avortement est-il possible en France ?",
+    "bonne_reponse": "Oui, l'IVG est légale (loi Veil de 1975) et remboursée. C'est une liberté inscrite dans la Constitution depuis 2024.",
+    "distracteurs": [
+      "Oui, mais uniquement sur autorisation d'un juge.",
+      "Non, seule l'interruption médicale de grossesse est autorisée.",
+      "Oui, mais elle n'est pas remboursée par l'Assurance maladie."
+    ]
+  },
+  {
+    "id": 236,
+    "theme": "Vivre dans la société française",
+    "question": "Travailler sans être déclaré est :",
+    "bonne_reponse": "Interdit : le travail dissimulé est puni par la loi.",
+    "distracteurs": [
+      "Toléré pour les emplois de moins de 10 heures par semaine.",
+      "Autorisé pour les emplois occasionnels non rémunérés.",
+      "Une simple irrégularité administrative sans sanction pénale."
+    ]
+  },
+  {
+    "id": 237,
+    "theme": "Vivre dans la société française",
+    "question": "Qu'est-ce que le SMIC ?",
+    "bonne_reponse": "Le salaire minimum légal en France (salaire minimum interprofessionnel de croissance).",
+    "distracteurs": [
+      "Le salaire moyen national, fixé chaque année par l'INSEE.",
+      "L'indemnité minimale versée par France Travail aux chômeurs.",
+      "Le seuil de pauvreté officiel en France."
+    ]
+  },
+  {
+    "id": 238,
+    "theme": "Vivre dans la société française",
+    "question": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
+    "bonne_reponse": "S'inscrire à France Travail (anciennement Pôle emploi).",
+    "distracteurs": [
+      "Contacter directement la mairie de son domicile.",
+      "S'inscrire à la Caisse d'allocations familiales.",
+      "Déposer une demande auprès du conseil départemental."
+    ]
+  },
+  {
+    "id": 239,
+    "theme": "Vivre dans la société française",
+    "question": "Quelle est la durée légale du temps de travail par semaine ?",
+    "bonne_reponse": "35 heures.",
+    "distracteurs": [
+      "39 heures.",
+      "40 heures.",
+      "32 heures."
+    ]
+  },
+  {
+    "id": 240,
+    "theme": "Vivre dans la société française",
+    "question": "Qui peut demander un congé parental d'éducation ?",
+    "bonne_reponse": "L'un ou l'autre des parents (le père comme la mère).",
+    "distracteurs": [
+      "Uniquement la mère, sauf accord exceptionnel de l'employeur.",
+      "Uniquement le parent qui a la garde principale après séparation.",
+      "Uniquement les parents ayant plus de deux enfants."
+    ]
+  },
+  {
+    "id": 241,
+    "theme": "Vivre dans la société française",
+    "question": "Une personne étrangère, en situation régulière, peut créer son entreprise :",
+    "bonne_reponse": "Oui, elle en a le droit.",
+    "distracteurs": [
+      "Non, ce droit est réservé aux citoyens français.",
+      "Oui, mais uniquement après 10 ans de résidence en France.",
+      "Non, sauf autorisation spéciale du ministère de l'Économie."
+    ]
+  },
+  {
+    "id": 242,
+    "theme": "Vivre dans la société française",
+    "question": "Une femme peut-elle créer son entreprise ?",
+    "bonne_reponse": "Oui, librement, dans les mêmes conditions qu'un homme.",
+    "distracteurs": [
+      "Oui, mais avec l'accord préalable de son conjoint.",
+      "Oui, sous réserve d'une autorisation spécifique de la Chambre de commerce.",
+      "Non, certaines activités restent réservées aux hommes."
+    ]
+  },
+  {
+    "id": 243,
+    "theme": "Vivre dans la société française",
+    "question": "Quels sont les textes qui définissent les règles au travail ?",
+    "bonne_reponse": "Le Code du travail et les conventions collectives.",
+    "distracteurs": [
+      "Le Code civil et les usages locaux.",
+      "La Constitution et les décrets ministériels uniquement.",
+      "Le règlement intérieur de chaque entreprise uniquement."
+    ]
+  },
+  {
+    "id": 244,
+    "theme": "Vivre dans la société française",
+    "question": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
+    "bonne_reponse": "Les litiges entre salariés et employeurs liés au contrat de travail.",
+    "distracteurs": [
+      "Les litiges entre locataires et propriétaires.",
+      "Les litiges familiaux liés au divorce.",
+      "Les infractions pénales commises sur le lieu de travail."
+    ]
+  },
+  {
+    "id": 245,
+    "theme": "Vivre dans la société française",
+    "question": "Qui a le droit de se syndiquer ?",
+    "bonne_reponse": "Tous les salariés (tout travailleur).",
+    "distracteurs": [
+      "Uniquement les salariés en contrat à durée indéterminée.",
+      "Uniquement les salariés du secteur public.",
+      "Uniquement les salariés ayant plus d'un an d'ancienneté."
+    ]
+  },
+  {
+    "id": 246,
+    "theme": "Vivre dans la société française",
+    "question": "Est-il possible de licencier une femme enceinte ou en congé maternité, en raison de sa grossesse ?",
+    "bonne_reponse": "Non, c'est interdit : c'est une discrimination punie par la loi.",
+    "distracteurs": [
+      "Oui, si l'entreprise traverse des difficultés économiques.",
+      "Oui, à condition de respecter un préavis de trois mois.",
+      "Oui, mais uniquement pendant la période d'essai."
+    ]
+  },
+  {
+    "id": 247,
+    "theme": "Vivre dans la société française",
+    "question": "L'instruction des enfants est obligatoire de :",
+    "bonne_reponse": "3 à 16 ans.",
+    "distracteurs": [
+      "De 6 à 16 ans.",
+      "De 3 à 18 ans.",
+      "De 6 à 18 ans."
+    ]
+  },
+  {
+    "id": 248,
+    "theme": "Vivre dans la société française",
+    "question": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
+    "bonne_reponse": "Des sanctions pénales : une amende, voire une peine d'emprisonnement en cas de manquement grave.",
+    "distracteurs": [
+      "Une simple convocation à la mairie, sans autre conséquence.",
+      "La suspension des allocations familiales uniquement.",
+      "Un avertissement de l'inspection académique, sans suite judiciaire."
+    ]
+  },
+  {
+    "id": 249,
+    "theme": "Vivre dans la société française",
+    "question": "Quelle est la définition de l'autorité parentale ?",
+    "bonne_reponse": "L'ensemble des droits et devoirs des parents envers leur enfant, exercés dans son intérêt : le protéger, l'éduquer, assurer son entretien.",
+    "distracteurs": [
+      "Le droit exclusif de décider du prénom et de la religion de l'enfant.",
+      "L'obligation financière des parents jusqu'à la majorité de l'enfant, sans autre responsabilité.",
+      "Le pouvoir de décision réservé au parent ayant la garde principale."
+    ]
+  },
+  {
+    "id": 250,
+    "theme": "Vivre dans la société française",
+    "question": "Quel motif d'absence est accepté par l'école ?",
+    "bonne_reponse": "La maladie de l'enfant.",
+    "distracteurs": [
+      "Un simple souhait de vacances en dehors des congés scolaires.",
+      "Une sortie familiale non exceptionnelle.",
+      "Un rendez-vous sans caractère médical ou administratif urgent."
+    ]
+  },
+  {
+    "id": 251,
+    "theme": "Vivre dans la société française",
+    "question": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+    "bonne_reponse": "Jusqu'à 16 ans (puis obligation de formation jusqu'à 18 ans).",
+    "distracteurs": [
+      "18 ans, sans exception.",
+      "14 ans.",
+      "15 ans."
+    ]
+  },
+  {
+    "id": 252,
+    "theme": "Vivre dans la société française",
+    "question": "À quel âge commence l'instruction obligatoire des enfants ?",
+    "bonne_reponse": "À 3 ans.",
+    "distracteurs": [
+      "6 ans.",
+      "4 ans.",
+      "2 ans."
+    ]
+  },
+  {
+    "id": 253,
+    "theme": "Vivre dans la société française",
+    "question": "Comment s'appellent les établissements scolaires que les élèves intègrent après l'école élémentaire ?",
+    "bonne_reponse": "Les collèges.",
+    "distracteurs": [
+      "Les lycées.",
+      "Les écoles maternelles.",
+      "Les universités."
+    ]
+  },
+  {
+    "id": 254,
+    "theme": "Vivre dans la société française",
+    "question": "En tant que parent d'élève, il est possible de :",
+    "bonne_reponse": "Rencontrer les enseignants, participer aux réunions et voter aux élections des représentants de parents d'élèves.",
+    "distracteurs": [
+      "Assister aux conseils de classe sans droit de parole.",
+      "Décider seul du redoublement de son enfant.",
+      "Choisir librement les enseignants de son enfant."
+    ]
+  },
+  {
+    "id": 255,
+    "theme": "Vivre dans la société française",
+    "question": "Quelle instruction est prévue pour les enfants qui ne parlent pas français ?",
+    "bonne_reponse": "Un enseignement renforcé du français dans des classes adaptées (unités pédagogiques UPE2A).",
+    "distracteurs": [
+      "Une dispense totale de scolarisation la première année.",
+      "Un enseignement exclusivement dans la langue maternelle de l'enfant.",
+      "Un redoublement systématique jusqu'à maîtrise du français."
+    ]
+  },
+  {
+    "id": 256,
+    "theme": "Vivre dans la société française",
+    "question": "S'agissant de l'accueil des enfants en situation de handicap à l'école, laquelle des propositions est vraie ?",
+    "bonne_reponse": "Tout enfant en situation de handicap a le droit d'être scolarisé, avec un accompagnement adapté si nécessaire.",
+    "distracteurs": [
+      "Seuls les enfants en situation de handicap léger peuvent être scolarisés en milieu ordinaire.",
+      "La scolarisation en milieu ordinaire est laissée à la seule appréciation de l'école.",
+      "Les enfants en situation de handicap sont scolarisés uniquement en établissement spécialisé."
+    ]
+  },
+  {
+    "id": 257,
+    "theme": "Vivre dans la société française",
+    "question": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?",
+    "bonne_reponse": "25 jours (28 jours au total avec les 3 jours du congé de naissance).",
+    "distracteurs": [
+      "11 jours.",
+      "16 jours.",
+      "14 jours."
+    ]
+  },
+  {
+    "id": 258,
+    "theme": "Vivre dans la société française",
+    "question": "Est-ce possible de punir physiquement ses enfants ?",
+    "bonne_reponse": "Non, les violences physiques ou psychologiques sur les enfants sont interdites (loi de 2019).",
+    "distracteurs": [
+      "Oui, dans une mesure raisonnable et proportionnée.",
+      "Oui, si cela reste dans le cadre familial privé.",
+      "Non, mais seulement à l'école, pas au domicile."
+    ]
+  }
+]
