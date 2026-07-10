@@ -15,11 +15,12 @@ st.set_page_config(page_title="QCM Entretien civique", page_icon="🇫🇷", lay
 CSS = """
 <style>
 .qc-card {
-    background: var(--background-color, #ffffff);
-    border: 1px solid rgba(128,128,128,0.25);
+    background: rgba(128,128,128,0.08);
+    border: 1px solid rgba(128,128,128,0.3);
     border-radius: 12px;
     padding: 1.2rem 1.4rem;
     margin-bottom: 1rem;
+    color: inherit;
 }
 .qc-badge {
     display: inline-block;
@@ -35,19 +36,25 @@ CSS = """
     font-size: 1.15rem;
     font-weight: 600;
     margin-bottom: 0.2rem;
+    color: inherit;
 }
 .qc-correct {
-    color: #1a7f37;
+    color: #2f9e44;
     font-weight: 600;
 }
 .qc-incorrect {
-    color: #c53030;
+    color: #e03131;
     font-weight: 600;
+}
+@media (prefers-color-scheme: dark) {
+    .qc-correct { color: #51cf66; }
+    .qc-incorrect { color: #ff6b6b; }
 }
 .qc-review-block {
     border-left: 3px solid rgba(128,128,128,0.3);
     padding-left: 0.8rem;
     margin-bottom: 1rem;
+    color: inherit;
 }
 </style>
 """
